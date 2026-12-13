@@ -1,5 +1,9 @@
 WEBVTT
 
+
+
+
+
 00:00:00.600 --> 00:00:17.160
 Trellis is a reasoning layer that sits between an organization's data and its decisions. It connects sources that were never designed to work together, reasons across them, and answers questions in plain language, with the evidence behind every claim.
 
@@ -18,8 +22,8 @@ From the questions, Trellis proposes the data: twelve public sources, from UN tr
 00:01:10.748 --> 00:01:15.980
 Then it asks whether that data is enough, group by group, and says what is still missing.
 
-00:01:17.280 --> 00:01:27.648
-An advisor sits alongside. Ask it for a check-in and it tells you where things stand and offers the next steps, with every number checked against the facts.
+00:01:29.010 --> 00:01:50.922
+And now a real question, typed in plain language: which components depend on the fewest origins? Trellis ranks all sixteen tier-one parts. Derailleurs come first, with ninety-one percent of imports from just two countries, and it charts the top eight. Every figure traces back to the trade records it was computed from.
 
-00:01:28.948 --> 00:01:49.684
-And finally, a real question: which components depend on the fewest origins? Derailleurs come first, with ninety-one percent of imports from just two countries. The answer arrives with its chart, and the trace of how it was computed. That is Trellis. One framework, pointed at your mission.
+00:01:54.490 --> 00:02:28.762
+A follow-up, in the same conversation: which tariff actions in the Federal Register named bicycle parts, and whose exposures do they touch? Twelve actions name bicycle codes. Eight of them reach supply nodes that fleet operators depend on, each listed with the codes it names, the countries, and the exposure per operator. And at the end, the provenance: which records and which links produced the answer. That is Trellis. One framework, pointed at your mission, with the evidence behind every answer.
