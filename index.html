@@ -8,7 +8,6 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Roboto+Mono:wght@400;500;700&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&display=swap" rel="stylesheet">
-<script src="https://unpkg.com/vis-network/standalone/umd/vis-network.min.js"></script>
 <style>
   :root {
     /* Overwatch-inspired light palette */
@@ -507,6 +506,53 @@
     .svc-services li { flex-direction: column; align-items: flex-start; gap: 4px; }
     .svc-services small { text-align: left; }
   }
+
+  /* ---- shared dark-editorial bands for Home, Solution and Use cases ---- */
+  section.svc-like { padding: 0; --n0:#0A0F1E; --n1:#141B33; --n2:#2A3560; --sky:#38BDF8; --gold:#F5C451; --slate:#9AA8BF; --paper:#F8F6F1; }
+  .svcb.open.sol { padding: 84px 0 72px; }
+  .svcb.open.sol h2.svc-display { max-width: 14ch; }
+  .svcb.open.sol .svc-lead { max-width: 62ch; margin-top: 4px; }
+  .svcb.after-float { padding-top: 140px; }
+  #how .how2-grid { padding-top: 8px; }
+  #how .how2-schematic { top: 84px; }
+  .home-ways { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: 56px; align-items: start; }
+  .home-ledger { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--text); }
+  .home-ledger li { border-bottom: 1px solid var(--border); }
+  .home-ledger li:last-child { border-bottom: 1px solid var(--text); }
+  .home-ledger a { display: grid; grid-template-columns: 56px 180px 1fr 32px; gap: 18px; align-items: baseline; padding: 20px 0; text-decoration: none; color: var(--text); transition: background .15s; }
+  .home-ledger a:hover { background: rgba(0,15,175,0.04); }
+  .home-ledger .n { font-family: 'Roboto Mono', monospace; font-size: 12px; font-weight: 700; color: var(--accent); }
+  .home-ledger .t { font-family: 'Fraunces', Georgia, serif; font-size: 24px; font-weight: 500; letter-spacing: -0.01em; font-variation-settings: "opsz" 60; }
+  .home-ledger .d { font-size: 14.5px; color: var(--text-mute); line-height: 1.5; }
+  .home-ledger .arr { font-size: 18px; color: var(--accent); text-align: right; }
+  .svcb.open.uc { padding: 76px 0 84px; }
+  .uc-head { max-width: 820px; margin-bottom: 40px; }
+  .uc-video { margin: 0; }
+  .uc-video video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; background: #000; border-radius: 6px; box-shadow: 0 30px 60px rgba(0,0,0,0.5); }
+  .uc-video figcaption { margin-top: 12px; font-family: 'Roboto Mono', monospace; font-size: 11px; color: var(--slate); letter-spacing: 0.04em; }
+  .uc-grid { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 64px; align-items: start; }
+  .uc-grid .legend { display: block; font-family: 'Roboto Mono', monospace; font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--text); border-top: 1px solid var(--text); padding-top: 12px; margin-bottom: 18px; }
+  .uc-chapters { list-style: none; margin: 0; padding: 0; }
+  .uc-chapters li { display: grid; grid-template-columns: 56px 1fr; gap: 14px; padding: 14px 0; border-bottom: 1px solid var(--border); cursor: pointer; }
+  .uc-chapters li:hover strong { color: var(--accent); }
+  .uc-chapters .tc { font-family: 'Roboto Mono', monospace; font-size: 12px; color: var(--accent); padding-top: 3px; }
+  .uc-chapters strong { display: block; font-size: 17px; margin-bottom: 4px; letter-spacing: -0.01em; }
+  .uc-chapters p { margin: 0; font-size: 14px; color: var(--text-mute); line-height: 1.5; grid-column: 2 / 3; }
+  .uc-facts { margin: 0; padding: 0; }
+  .uc-facts div { display: grid; grid-template-columns: 120px 1fr; gap: 14px; align-items: baseline; padding: 10px 0; border-bottom: 1px solid var(--border); }
+  .uc-facts dt { font-family: 'Fraunces', Georgia, serif; font-size: 36px; font-weight: 400; letter-spacing: -0.02em; color: var(--n1); font-variation-settings: "opsz" 144; }
+  .uc-facts dd { margin: 0; font-size: 13.5px; color: var(--text-mute); line-height: 1.45; }
+  .uc-others { list-style: none; margin: 0; padding: 0; }
+  .uc-others li { padding: 10px 0; border-bottom: 1px solid var(--border); }
+  .uc-others a { font-weight: 600; text-decoration: none; color: var(--text); border-bottom: 1px solid rgba(0,15,175,0.3); }
+  .uc-others a:hover { color: var(--accent); }
+  .uc-others small { display: block; font-size: 13px; color: var(--text-mute); margin-top: 3px; }
+  @media (max-width: 900px) {
+    .home-ways, .uc-grid { grid-template-columns: 1fr; gap: 32px; }
+    .home-ledger a { grid-template-columns: 40px 1fr 24px; }
+    .home-ledger .d { grid-column: 2 / 3; }
+    .svcb.after-float { padding-top: 100px; }
+  }
 </style>
 </head>
 <body>
@@ -526,52 +572,64 @@
 </nav>
 
 <div class="view" id="view-home">
-<header id="top">
-  <div class="wrap">
-    <span class="eyebrow">Trellis Intelligence</span>
-    <h1 class="hero">Trellis</h1>
-    <div class="hero-underline"></div>
-    <p class="hero-tagline">AI for the people who have to make the call</p>
-    <p class="hero-sub"><b>Trellis is the reasoning layer between your data and your decisions.</b> It connects fragmented data across systems and formats, reasons across those sources, and answers questions in plain language — with evidence behind every claim.</p>
-    <div class="hero-agent">
-      <span class="ha-step">🔗&nbsp; Connect</span><span class="sep">→</span>
-      <span class="ha-step">🧠&nbsp; Reason</span><span class="sep">→</span>
-      <span class="ha-step">🎯&nbsp; Decide</span><span class="sep">→</span>
-      <span class="ha-step">🔍&nbsp; Verify</span>
-    </div>
-    <div class="hero-btns">
-      <a class="btn btn-primary" href="#usecases">▶  See it answer real questions</a>
-      <a class="btn btn-ghost" href="#solution">How it works</a>
-    </div>
-  </div>
-</header>
+<section id="home" class="svc-like">
 
-<section>
-  <div class="wrap">
-    <div class="sec-eyebrow">Explore</div>
-    <h2>Five ways in
-      <span class="sub">Each part of Trellis is its own page — start wherever your question lives.</span></h2>
-    <div class="explore-grid">
-      <a class="explore-card" href="#solution"><div class="xi">🧩</div><div class="xt">Solution</div><div class="xd">How Trellis turns your data into one reasoning graph — in four steps.</div><span class="xarr">Open →</span></a>
-      <a class="explore-card" href="#usecases"><div class="xi">💬</div><div class="xt">Use cases</div><div class="xd">Aviation, patents, weather, health — real questions, cited answers.</div><span class="xarr">Open →</span></a>
-      <a class="explore-card" href="#services"><div class="xi">🤝</div><div class="xt">Services</div><div class="xd">Pilots, integration, custom agents, and AI-assurance advisory.</div><span class="xarr">Open →</span></a>
-      <a class="explore-card" href="#benefits"><div class="xi">⚖️</div><div class="xt">Benefits</div><div class="xd">Why Trellis is cheaper, faster, better and safer than the alternatives.</div><span class="xarr">Open →</span></a>
-      <a class="explore-card" href="#about"><div class="xi">🧭</div><div class="xt">About</div><div class="xd">The company, the mission, and how to bring Trellis to your data.</div><span class="xarr">Open →</span></a>
+  <div class="svcb dark open">
+    <div class="wrap svc-open">
+      <div class="svc-open-text">
+        <h2 class="svc-display">AI for the people who have to <em>make the call.</em></h2>
+        <p class="svc-lead">Trellis is the reasoning layer between your data and your decisions. It connects fragmented data across systems and formats, reasons across those sources, and answers questions in plain language — with evidence behind every claim.</p>
+        <div class="svc-ctas"><a class="svc-btn" href="#usecases">Watch it answer real questions</a><a class="svc-textlink" href="#solution">How it works →</a></div>
+      </div>
+      <figure class="svc-shot float">
+        <div class="frame"><span></span><span></span><span></span><em>app.trellis-intelligence.com</em></div>
+        <img src="assets/svc_mission.jpg" alt="The Trellis console running the US bicycle supply-chain mission" loading="eager">
+      </figure>
     </div>
   </div>
+
+  <div class="svcb paper proof">
+    <div class="wrap">
+      <dl class="svc-proof">
+        <div><dt>7</dt><dd>live missions on one framework</dd></div>
+        <div><dt>44,990</dt><dd>objects in the largest graph</dd></div>
+        <div><dt>181,685</dt><dd>connections between them</dd></div>
+        <div><dt>1:1</dt><dd>every answer, its evidence</dd></div>
+      </dl>
+      <p class="svc-caption">Live — the bicycle supply-chain mission above, as it runs today.</p>
+    </div>
+  </div>
+
+  <div class="svcb cream">
+    <div class="wrap home-ways">
+      <div class="home-ways-head">
+        <h3 class="svc-display sm">Five ways in.</h3>
+        <p class="svc-keep">Each part of Trellis is its own page — start wherever your question lives.</p>
+      </div>
+      <ol class="home-ledger">
+        <li><a href="#solution"><span class="n">01</span><span class="t">Solution</span><span class="d">How Trellis turns your data into one reasoning layer — in four steps.</span><span class="arr">→</span></a></li>
+        <li><a href="#usecases"><span class="n">02</span><span class="t">Use cases</span><span class="d">The bicycle supply-chain mission, end to end, on real data — and the other missions it runs beside.</span><span class="arr">→</span></a></li>
+        <li><a href="#services"><span class="n">03</span><span class="t">Services</span><span class="d">A fixed-fee pilot, enterprise deployment, and AI-assurance advisory.</span><span class="arr">→</span></a></li>
+        <li><a href="#benefits"><span class="n">04</span><span class="t">Benefits</span><span class="d">Why Trellis is cheaper, faster, better and safer than the alternatives.</span><span class="arr">→</span></a></li>
+        <li><a href="#about"><span class="n">05</span><span class="t">About</span><span class="d">The company, the mission, and how to bring Trellis to your data.</span><span class="arr">→</span></a></li>
+      </ol>
+    </div>
+  </div>
+
 </section>
 </div><!-- /view-home -->
 
 <!-- ============ SOLUTION (how it works) ============ -->
 <div class="view" id="view-solution" style="display:none">
-<section class="alt" id="how">
-  <div class="wrap">
-    <div class="how2-head">
-      <h2 class="how2-title">One framework.<br>Point it at your mission.</h2>
-      <p class="how2-lead">Describe the mission, point at your data. Trellis stands up a reasoning layer configured to that mission — and answers in plain language, with a full evidence trail behind every claim.</p>
+<section id="how" class="svc-like">
+  <div class="svcb dark open sol">
+    <div class="wrap">
+      <h2 class="svc-display">One framework.<br>Point it at <em>your</em> mission.</h2>
+      <p class="svc-lead">Describe the mission, point at your data. Trellis stands up a reasoning layer configured to that mission — and answers in plain language, with a full evidence trail behind every claim.</p>
     </div>
-
-    <div class="how2-grid">
+  </div>
+  <div class="svcb cream">
+    <div class="wrap how2-grid">
       <ol class="how2-ledger">
         <li>
           <span class="n">01</span>
@@ -606,7 +664,6 @@
           </div>
         </li>
       </ol>
-
       <figure class="how2-schematic" aria-label="How Trellis turns sources into mission intelligence">
         <div class="st">
           <span class="legend">Sources</span>
@@ -628,7 +685,7 @@
             <li>Ask</li><li>Investigate</li><li>Monitor</li><li>Explain</li><li>Recommend</li>
           </ul>
         </div>
-        <figcaption>One framework, configured per mission. The same layer runs seven live missions today.</figcaption>
+        <figcaption>One framework, configured per mission.</figcaption>
       </figure>
     </div>
   </div>
@@ -637,21 +694,50 @@
 
 <!-- ============ USE CASES (domains + live demos) ============ -->
 <div class="view" id="view-usecases" style="display:none">
-<section id="domains">
-  <div class="wrap">
-    <div class="sec-eyebrow">Use cases</div>
-    <h2>Pick who you are. Ask what they'd ask.
-      <span class="sub">Each one below is a real person with a real question, answered on real data. Watch Trellis answer, source by source.</span></h2>
-
-    <div class="proven">
-      <div class="pv-k">Proven missions</div>
-      <div class="pv-items"><span>Aviation &amp; Aerospace</span><span>Healthcare</span><span>Intellectual Property</span><span>Weather Intelligence</span><span>Supply-Chain Intelligence</span></div>
-      <div class="pv-tag">One reasoning architecture. Different missions.</div>
+<section id="domains" class="svc-like">
+  <div class="svcb dark open uc">
+    <div class="wrap">
+      <div class="uc-head">
+        <h2 class="svc-display">Watch one mission, <em>end to end.</em></h2>
+        <p class="svc-lead">The US bicycle supply chain: twelve public sources, a graded data plan, an advisor you can question, and answers with their evidence. Recorded on the live system — nothing staged.</p>
+      </div>
+      <figure class="uc-video">
+        <video id="ucVideo" controls playsinline preload="metadata" poster="assets/bikes_poster.jpg">
+          <source src="assets/bikes_walkthrough.mp4" type="video/mp4">
+        </video>
+        <figcaption>app.trellis-intelligence.com · the bikes mission · silent screen recording</figcaption>
+      </figure>
     </div>
-
-    <div id="domainBands"></div>
-
-    <p class="intro" style="margin-top:34px">Cybersecurity, defense multi-domain operations, space operations, and energy are ready to stand up next — each with a clear data backbone and the same architecture.</p>
+  </div>
+  <div class="svcb cream">
+    <div class="wrap uc-grid">
+      <div>
+        <span class="legend">What you are watching</span>
+        <ol class="uc-chapters" id="ucChapters">
+          <li data-t="0"><span class="tc">0:00</span><strong>The mission and its questions</strong><p>Twenty analytical questions in eight groups. Everything downstream is derived from them.</p></li>
+          <li data-t="5.7"><span class="tc">0:06</span><strong>The data the questions need</strong><p>Twelve sources the agent proposed, each with its rationale, what it serves, and what it still needs.</p></li>
+          <li data-t="13.8"><span class="tc">0:14</span><strong>Is the data enough?</strong><p>Each question group graded on the data that actually arrived — ready, partial, blocked — with the action that moves it.</p></li>
+          <li data-t="20.0"><span class="tc">0:20</span><strong>The advisor's check-in</strong><p>What is in place, what needs a decision, and the actions offered as buttons. Every number it uses is checked against the facts.</p></li>
+          <li data-t="28.5"><span class="tc">0:28</span><strong>A question, answered with its evidence</strong><p>Components ranked by origin concentration, charted, with the trace behind the figures.</p></li>
+        </ol>
+      </div>
+      <div class="uc-side">
+        <span class="legend">What the mission holds</span>
+        <dl class="uc-facts">
+          <div><dt>12</dt><dd>public sources, from UN Comtrade to CPSC recalls</dd></div>
+          <div><dt>44,990</dt><dd>objects — products, origins, flows, exposures, alerts</dd></div>
+          <div><dt>91%</dt><dd>of US derailleur imports from two countries — the finding</dd></div>
+        </dl>
+        <span class="legend" style="margin-top:28px">Also running on the same framework</span>
+        <ul class="uc-others">
+          <li><a href="#demo/aviation">Aviation &amp; aerospace</a><small>pre-, in- and post-flight decisions from live ADS-B, NOTAMs and weather</small></li>
+          <li><a href="#demo/patents">Intellectual property</a><small>prior-art and competitive-IP reasoning over the USPTO corpus</small></li>
+          <li><a href="#demo/weather">Weather intelligence</a><small>foundation weather models scored against two truths at KJFK</small></li>
+          <li><a href="#demo/health">Healthcare</a><small>a personal health record, questioned in plain language with citations</small></li>
+        </ul>
+        <p class="svc-keep" style="margin-top:22px">Cybersecurity, defense multi-domain operations, space operations and energy are ready to stand up next.</p>
+      </div>
+    </div>
   </div>
 </section>
 </div><!-- /view-usecases -->
@@ -675,21 +761,8 @@
     </div>
   </div>
 
-  <!-- ░ proof ░ -->
-  <div class="svcb paper proof">
-    <div class="wrap">
-      <dl class="svc-proof">
-        <div><dt>7</dt><dd>live missions on one framework</dd></div>
-        <div><dt>44,990</dt><dd>objects in the largest graph</dd></div>
-        <div><dt>181,685</dt><dd>connections between them</dd></div>
-        <div><dt>1:1</dt><dd>every answer, its evidence</dd></div>
-      </dl>
-      <p class="svc-caption">Live — the bicycle supply-chain mission above, as it runs today.</p>
-    </div>
-  </div>
-
   <!-- ░ 01 ░ -->
-  <div class="svcb cream">
+  <div class="svcb cream after-float">
     <div class="wrap svc-offer">
       <div class="svc-offer-text">
         <span class="svc-wm">01</span>
@@ -726,7 +799,7 @@
         <p class="svc-keep"><b>Scoped per deployment.</b> No platform licence to renew; nothing stops working if an engagement ends.</p>
       </div>
       <figure class="svc-shot">
-        <img src="assets/svc_explorer.jpg" alt="The ontology explorer: an alert opened to the objects it was built from, two levels up" loading="lazy">
+        <img src="assets/svc_lineage.jpg" alt="An alert opened to the objects it was built from, two levels up, each with the edge it came through" loading="lazy">
         <figcaption><b>Any object, opened to what it was computed from.</b> The lineage a reviewer, or a regulator, can follow.</figcaption>
       </figure>
     </div>
@@ -1191,119 +1264,6 @@
     }
   };
 
-  // ---- interactive knowledge-graph datasets (same node-type colors as the dashboard) ----
-  // node: {id, label, group(type), c(color), s(size)} · edge: {f, t, l(edge_type)}
-  var GRAPHS = {
-    aviation: {
-      nodes: [
-        {id:'f',  label:'DAL1514',        group:'Flight',         c:'#1a73e8', s:34},
-        {id:'kjfk',label:'KJFK',          group:'Airport',        c:'#5f6368', s:24},
-        {id:'kmia',label:'KMIA',          group:'Airport',        c:'#5f6368', s:16},
-        {id:'notam',label:'NOTAM RWY 04/22',group:'Notam',        c:'#ea4335', s:20},
-        {id:'metar',label:'METAR',        group:'WxObservation',  c:'#34a853', s:20},
-        {id:'intent',label:'ATC clearance',group:'IntentEvent',   c:'#e91e63', s:20},
-        {id:'atc',label:'KJFK Final feed',group:'AtcTransmission',c:'#9c27b0', s:16},
-        {id:'adv',label:'RL advisory',    group:'RLAdvisory',     c:'#00897b', s:20}
-      ],
-      edges: [
-        {f:'f',t:'kmia',l:'DEPARTED_FROM'},{f:'f',t:'kjfk',l:'ARRIVES_AT'},
-        {f:'f',t:'notam',l:'FLIGHT_INTERSECTED_NOTAM'},{f:'notam',t:'kjfk',l:'NOTAM_AT_AIRPORT'},
-        {f:'metar',t:'kjfk',l:'OBSERVED_AT_AIRPORT'},{f:'intent',t:'f',l:'ADDRESSED_TO_FLIGHT'},
-        {f:'intent',t:'atc',l:'EXTRACTED_FROM'},{f:'adv',t:'f',l:'ADVISORY_FOR'}
-      ]
-    },
-    patents: {
-      nodes: [
-        {id:'app',label:'17/486,317',     group:'PatentApplication',c:'#4285f4', s:34},
-        {id:'rc', label:'Rockwell Collins',group:'Assignee',       c:'#f9ab00', s:22},
-        {id:'cpc',label:'CPC G01S 13/95', group:'CPCClass',        c:'#9c27b0', s:22},
-        {id:'oa', label:'Office action',  group:'OfficeAction',    c:'#ea4335', s:22},
-        {id:'wood',label:'Woodell ’088',  group:'PriorArt',        c:'#185abc', s:22},
-        {id:'claim',label:'Claim 1',      group:'Claim',           c:'#fbbc04', s:16}
-      ],
-      edges: [
-        {f:'app',t:'rc',l:'ASSIGNED_TO'},{f:'app',t:'cpc',l:'CLASSIFIED_UNDER'},
-        {f:'app',t:'oa',l:'HAS_OFFICE_ACTION'},{f:'oa',t:'wood',l:'CITES §102/§103'},
-        {f:'app',t:'claim',l:'HAS_CLAIM'},{f:'wood',t:'cpc',l:'CLASSIFIED_UNDER'}
-      ]
-    },
-    weather: {
-      nodes: [
-        {id:'kjfk',label:'KJFK',          group:'Station',        c:'#185abc', s:30},
-        {id:'aurora',label:'Aurora',      group:'WxModel',        c:'#1a73e8', s:24},
-        {id:'pangu',label:'Pangu',        group:'WxModel',        c:'#9c27b0', s:22},
-        {id:'prithvi',label:'Prithvi',    group:'WxModel',        c:'#00897b', s:18},
-        {id:'hrrr',label:'HRRR baseline', group:'WxModel',        c:'#5f6368', s:18},
-        {id:'metar',label:'METAR truth',  group:'WxObservation',  c:'#34a853', s:20},
-        {id:'era5',label:'ERA5 truth',    group:'WxObservation',  c:'#f9ab00', s:20}
-      ],
-      edges: [
-        {f:'aurora',t:'kjfk',l:'FORECASTS'},{f:'pangu',t:'kjfk',l:'FORECASTS'},
-        {f:'prithvi',t:'kjfk',l:'FORECASTS'},{f:'hrrr',t:'kjfk',l:'FORECASTS'},
-        {f:'aurora',t:'metar',l:'VERIFIED_AGAINST'},{f:'aurora',t:'era5',l:'VERIFIED_AGAINST'},
-        {f:'pangu',t:'metar',l:'VERIFIED_AGAINST'},{f:'pangu',t:'era5',l:'VERIFIED_AGAINST'}
-      ]
-    },
-    trade: {
-      nodes: [
-        {id:'bike', label:'Complete bicycle',  group:'Product',    c:'#1a73e8', s:30},
-        {id:'der',  label:'Derailleurs',       group:'Product',    c:'#ea4335', s:26},
-        {id:'twn',  label:'Taiwan 64.6%',      group:'Country',    c:'#f9ab00', s:24},
-        {id:'jpn',  label:'Japan 25.9%',       group:'Country',    c:'#f9ab00', s:20},
-        {id:'alu',  label:'Aluminium',         group:'Commodity',  c:'#34a853', s:18},
-        {id:'pwr',  label:'Electricity 38%',   group:'Commodity',  c:'#34a853', s:16},
-        {id:'port', label:'Los Angeles 25.7%', group:'Port',       c:'#5f6368', s:18}
-      ],
-      edges: [
-        {f:'der',t:'bike',l:'INPUT_TO 10%'},{f:'twn',t:'der',l:'SUPPLIES'},
-        {f:'jpn',t:'der',l:'SUPPLIES'},{f:'alu',t:'der',l:'INPUT_TO'},
-        {f:'pwr',t:'alu',l:'INPUT_TO 38%'},{f:'twn',t:'port',l:'ENTERS_VIA'},
-        {f:'der',t:'port',l:'LANDS_AT'}
-      ]
-    },
-    health: {
-      nodes: [
-        {id:'you',label:'You',            group:'Patient',        c:'#1a73e8', s:32},
-        {id:'cond',label:'Ischemic chest pain',group:'Condition', c:'#ea4335', s:24},
-        {id:'ekg',label:'EKG panel',      group:'LabResult',      c:'#34a853', s:18},
-        {id:'ibu',label:'Ibuprofen 600mg',group:'Medication',     c:'#f9ab00', s:20},
-        {id:'nap',label:'Naproxen 500mg', group:'Medication',     c:'#f9ab00', s:20},
-        {id:'enc',label:'Encounter',      group:'Encounter',      c:'#5f6368', s:16}
-      ],
-      edges: [
-        {f:'you',t:'cond',l:'HAS_CONDITION'},{f:'you',t:'ibu',l:'TAKES'},
-        {f:'you',t:'nap',l:'TAKES'},{f:'cond',t:'ekg',l:'EVIDENCED_BY'},
-        {f:'enc',t:'cond',l:'DIAGNOSED_AT'},{f:'ibu',t:'cond',l:'CV_CAUTION_FOR'},
-        {f:'nap',t:'cond',l:'CV_CAUTION_FOR'}
-      ]
-    }
-  };
-
-  var _visNet = null;
-  function initVisGraph(key) {
-    if (typeof vis === 'undefined') return;            // CDN not loaded
-    var g = GRAPHS[key]; if (!g) return;
-    var el = document.getElementById('visGraph'); if (!el) return;
-    var nodes = new vis.DataSet(g.nodes.map(function(n){
-      return { id:n.id, label:n.label, title:n.group+' · '+n.label, group:n.group,
-               color:{ background:n.c, border:'#ffffff', highlight:{background:n.c,border:'#111'} },
-               size:n.s||18, font:{ color:'#111', size:14, face:'Inter', strokeWidth:4, strokeColor:'#fff' } };
-    }));
-    var edges = new vis.DataSet(g.edges.map(function(e){ return { from:e.f, to:e.t, label:e.l }; }));
-    var opts = {
-      nodes: { shape:'dot', borderWidth:3 },
-      edges: { color:{ color:'#c9c2b5', highlight:'#000faf' }, width:1.4,
-               arrows:{ to:{ enabled:true, scaleFactor:0.55 } },
-               font:{ size:10, color:'#8a8578', strokeWidth:4, strokeColor:'#ffffff', align:'middle' },
-               smooth:{ enabled:true, type:'dynamic' } },
-      physics: { barnesHut:{ gravitationalConstant:-9000, centralGravity:0.35, springLength:130, springConstant:0.045 },
-                 stabilization:{ iterations:180 } },
-      interaction: { hover:true, tooltipDelay:120, zoomView:true, dragView:true, dragNodes:true }
-    };
-    if (_visNet) { _visNet.destroy(); _visNet = null; }
-    _visNet = new vis.Network(el, { nodes:nodes, edges:edges }, opts);
-    _visNet.once('stabilizationIterationsDone', function(){ _visNet.fit({ animation:false }); });
-  }
 
   var current = 'aviation';
 
@@ -1358,11 +1318,8 @@
     // verdict + interactive knowledge-graph step
     html += '<div class="step"><div class="step-card verdict" style="--c:var(--good)"><div class="step-icon">🧠</div><div class="step-main">'
       + '<div class="step-k">The answer — one connected trace</div><div class="step-title">'+d.verdict+'</div>'
-      + '<div class="visgraph" id="visGraph"></div>'
-      + '<div class="visgraph-cap"><b>drag</b> nodes · <b>scroll</b> to zoom · <b>hover</b> for the node type — the same live knowledge graph the Trellis dashboard renders</div>'
       + '<div class="step-body" style="text-align:center;margin-top:10px">'+d.verdictBody+'</div></div></div></div>';
     document.getElementById('steps').innerHTML = html;
-    setTimeout(function(){ initVisGraph(key); }, 60);
     var btn = document.getElementById('runBtn'); btn.disabled=false; btn.textContent='Run ▸';
   }
 
@@ -1632,6 +1589,17 @@
 
   // route on load and whenever the hash changes (back/forward works)
   renderLandingBands();
+  // use-case chapters seek the walkthrough video
+  (function(){
+    var list = document.getElementById('ucChapters'), v = document.getElementById('ucVideo');
+    if (!list || !v) return;
+    list.addEventListener('click', function(e){
+      var li = e.target.closest('li[data-t]'); if (!li) return;
+      var t = parseFloat(li.getAttribute('data-t')); if (isNaN(t)) return;
+      v.currentTime = t; v.play();
+      v.scrollIntoView({behavior:'smooth', block:'center'});
+    });
+  })();
   window.addEventListener('hashchange', route);
   route();
 </script>
