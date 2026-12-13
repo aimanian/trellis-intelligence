@@ -428,51 +428,82 @@
   @media (max-width: 900px) { .svc-scroll-hint { display: block; } }
   @media (max-width: 520px) { .svc-stops { grid-template-columns: 1fr; } }
 
-  /* ---- Services v3: statement + live product, proof strip, three editorial bands ---- */
+
+  /* ---- Services, dark editorial: full-bleed bands, serif display, the product itself ---- */
+  #svc { padding: 0; --n0:#0A0F1E; --n1:#141B33; --n2:#2A3560; --sky:#38BDF8; --gold:#F5C451; --slate:#9AA8BF; --paper:#F8F6F1; }
+  .svcb { padding: 84px 0; }
+  .svcb.dark { background: linear-gradient(170deg, var(--n0) 0%, var(--n1) 70%, #1a2342 100%); color: #F1F5F9; }
+  .svcb.cream { background: var(--bg); }
+  .svcb.white { background: #ffffff; }
+  .svcb.white.two { background: var(--paper); }
+  .svcb.white.two .svc-shot img { box-shadow: 0 30px 60px rgba(17,17,17,0.16); border-color: #ddd6ca; }
+  .svcb.paper { background: var(--paper); padding: 0; border-bottom: 1px solid var(--border); }
+  .svcb.open { padding: 76px 0 0; overflow: visible; }
+  .svcb.close { padding: 72px 0 80px; }
   .svc-display { font-family: 'Fraunces', Georgia, 'Times New Roman', serif; font-weight: 500; letter-spacing: -0.02em; text-align: left; font-variation-settings: "opsz" 144; }
-  .svc-display em { font-style: italic; color: var(--accent); }
-  h2.svc-display { font-size: 54px; line-height: 1.02; margin: 0 0 22px; }
-  h3.svc-display.sm { font-size: 36px; line-height: 1.05; margin: 10px 0 14px; }
-  .how2-title { font-family: 'Fraunces', Georgia, serif; font-weight: 500; font-variation-settings: "opsz" 144; }
-  .svc-open { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 56px; align-items: center; margin-bottom: 40px; }
-  .svc-ctas { display: flex; align-items: center; gap: 22px; margin-top: 26px; flex-wrap: wrap; }
-  .svc-textlink { font-weight: 700; color: var(--accent); text-decoration: none; border-bottom: 1px solid rgba(0,15,175,0.3); padding-bottom: 2px; }
-  .svc-textlink:hover { border-bottom-color: var(--accent); }
+  .svc-display em { font-style: italic; color: var(--sky); }
+  .svcb.cream .svc-display em, .svcb.white .svc-display em { color: var(--accent); }
+  h2.svc-display { font-size: 58px; line-height: 1.0; margin: 0 0 24px; color: #F8FAFC; }
+  h3.svc-display.sm { font-size: 40px; line-height: 1.04; margin: 0 0 16px; }
+  .svcb.dark h3.svc-display.sm { color: #F8FAFC; }
+  .svc-lead { font-size: 18px; line-height: 1.6; color: var(--slate); margin: 0; max-width: 56ch; }
+  .svc-lead a { color: var(--sky); }
+  .svcb.open .svc-open { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 56px; align-items: end; }
+  .svcb.open .svc-open-text { padding-bottom: 92px; }
+  .svc-ctas { display: flex; align-items: center; gap: 24px; margin-top: 30px; flex-wrap: wrap; }
+  .svc-btn { display: inline-block; background: var(--sky); color: var(--n0); font-weight: 700; font-size: 15px; padding: 13px 24px; border-radius: 4px; text-decoration: none; letter-spacing: 0.01em; transition: transform .15s, background .15s; }
+  .svc-btn:hover { background: var(--gold); transform: translateY(-1px); }
+  .svc-textlink { font-weight: 600; color: #F1F5F9; text-decoration: none; border-bottom: 1px solid rgba(241,245,249,0.35); padding-bottom: 2px; }
+  .svc-textlink:hover { border-bottom-color: var(--sky); color: var(--sky); }
   .svc-shot { margin: 0; }
-  .svc-shot img { display: block; width: 100%; height: auto; border: 1px solid var(--border); border-radius: 6px; box-shadow: 0 24px 60px rgba(17,17,17,0.12), 0 2px 6px rgba(17,17,17,0.06); }
-  .svc-shot.hero .frame { display: flex; gap: 6px; padding: 9px 12px; background: #e9e4dc; border: 1px solid var(--border); border-bottom: none; border-radius: 8px 8px 0 0; }
-  .svc-shot.hero .frame span { width: 9px; height: 9px; border-radius: 50%; background: #cfc8bc; }
-  .svc-shot.hero img { border-radius: 0 0 6px 6px; }
-  .svc-shot figcaption { margin-top: 12px; font-size: 13px; color: var(--text-mute); line-height: 1.5; }
-  .svc-proof { display: grid; grid-template-columns: repeat(4, 1fr); margin: 0 0 72px; padding: 0; border-top: 1px solid var(--text); border-bottom: 1px solid var(--text); }
-  .svc-proof div { padding: 22px 20px 22px 0; border-left: 1px solid var(--border); padding-left: 20px; }
-  .svc-proof div:first-child { border-left: none; padding-left: 0; }
-  .svc-proof dt { font-family: 'Fraunces', Georgia, serif; font-weight: 500; font-size: 40px; line-height: 1; letter-spacing: -0.02em; margin: 0 0 8px; font-variation-settings: "opsz" 144; }
-  .svc-proof dd { margin: 0; font-size: 13px; color: var(--text-mute); }
-  .svc-offer { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 64px; align-items: center; padding: 56px 0; border-top: 1px solid var(--border); }
+  .svc-shot img { display: block; width: 100%; height: auto; border-radius: 0 0 6px 6px; }
+  .svc-shot.float { position: relative; margin-bottom: -58px; z-index: 2; filter: drop-shadow(0 30px 50px rgba(0,0,0,0.45)); }
+  .svc-shot .frame { display: flex; align-items: center; gap: 6px; padding: 10px 12px; background: var(--n2); border-radius: 8px 8px 0 0; }
+  .svc-shot .frame span { width: 9px; height: 9px; border-radius: 50%; background: rgba(241,245,249,0.25); }
+  .svc-shot .frame em { margin-left: auto; font-style: normal; font-family: 'Roboto Mono', monospace; font-size: 11px; color: var(--slate); letter-spacing: 0.04em; }
+  .svcb.cream .svc-shot img, .svcb.white .svc-shot img { border-radius: 4px; border: 1px solid var(--border); box-shadow: 0 30px 60px rgba(17,17,17,0.14); }
+  .svc-shot figcaption { margin-top: 14px; font-size: 13.5px; color: var(--text-mute); line-height: 1.5; padding-left: 12px; border-left: 3px solid var(--gold); }
+  .svc-shot figcaption b { color: var(--text); font-weight: 600; }
+  .svc-proof { display: grid; grid-template-columns: repeat(4, 1fr); margin: 0; padding: 96px 0 28px; }
+  .svc-proof div { padding: 0 24px 0 0; }
+  .svc-proof div + div { border-left: 1px solid var(--border); padding-left: 24px; }
+  .svc-proof dt { font-family: 'Fraunces', Georgia, serif; font-weight: 400; font-size: 64px; line-height: 0.95; letter-spacing: -0.03em; margin: 0 0 12px; color: var(--n1); font-variation-settings: "opsz" 144; }
+  .svc-proof dd { margin: 0; font-size: 13px; color: var(--text-mute); letter-spacing: 0.01em; }
+  .svc-caption { margin: 0; padding: 0 0 26px; font-family: 'Roboto Mono', monospace; font-size: 11px; color: var(--text-mute); letter-spacing: 0.04em; }
+  .svc-offer { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 72px; align-items: center; }
   .svc-offer.flip .svc-offer-text { order: 2; } .svc-offer.flip .svc-shot { order: 1; }
-  .svc-no { font-family: 'Roboto Mono', monospace; font-size: 13px; font-weight: 700; color: var(--accent); letter-spacing: 0.08em; }
-  .svc-promise { font-size: 19px; line-height: 1.4; margin: 0 0 18px; color: var(--text); font-weight: 500; }
-  .svc-list { list-style: none; margin: 0 0 18px; padding: 0; }
-  .svc-list li { position: relative; padding: 8px 0 8px 22px; font-size: 15px; line-height: 1.5; color: var(--text-mute); border-top: 1px solid var(--border); }
+  .svc-offer-text { position: relative; }
+  .svc-wm { display: block; font-family: 'Fraunces', Georgia, serif; font-weight: 300; font-size: 120px; line-height: 0.8; letter-spacing: -0.04em; color: transparent; -webkit-text-stroke: 1px rgba(17,17,17,0.35); margin: 0 0 18px -4px; font-variation-settings: "opsz" 144; }
+  .svcb.dark .svc-wm { -webkit-text-stroke: 1px rgba(241,245,249,0.45); }
+  .svc-promise { font-size: 20px; line-height: 1.4; margin: 0 0 20px; font-weight: 500; }
+  .svcb.dark .svc-promise { color: #F1F5F9; }
+  .svc-list { list-style: none; margin: 0 0 20px; padding: 0; }
+  .svc-list li { position: relative; padding: 9px 0 9px 24px; font-size: 15px; line-height: 1.5; color: var(--text-mute); border-top: 1px solid var(--border); }
   .svc-list li:last-child { border-bottom: 1px solid var(--border); }
-  .svc-list li::before { content: ""; position: absolute; left: 2px; top: 16px; width: 7px; height: 7px; background: var(--accent); }
-  .svc-keep { margin: 0; font-size: 14px; color: var(--text-mute); line-height: 1.55; }
-  .svc-services { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--text); }
-  .svc-services li { display: flex; align-items: baseline; justify-content: space-between; gap: 18px; padding: 18px 0; border-bottom: 1px solid var(--border); }
-  .svc-services li:last-child { border-bottom: 1px solid var(--text); }
-  .svc-services span { font-family: 'Fraunces', Georgia, serif; font-size: 24px; font-weight: 500; letter-spacing: -0.01em; font-variation-settings: "opsz" 60; }
-  .svc-services small { font-family: 'Roboto Mono', monospace; font-size: 11px; color: var(--text-mute); text-align: right; letter-spacing: 0.02em; }
-  .svc-path { margin: 24px 0 56px; }
-  .svc-foot-cta .btn { margin-top: 12px; }
-  .svc-foot a.btn { color: #ffffff; }
+  .svc-list li::before { content: ""; position: absolute; left: 2px; top: 17px; width: 8px; height: 8px; background: var(--accent); }
+  .svc-keep { margin: 0; font-size: 14.5px; color: var(--text-mute); line-height: 1.55; }
+  .svc-keep b { color: var(--text); font-weight: 600; }
+  .svcb.dark .svc-keep { color: var(--slate); }
+  .svc-services { list-style: none; margin: 0; padding: 0; border-top: 1px solid rgba(241,245,249,0.45); }
+  .svc-services li { display: flex; align-items: baseline; justify-content: space-between; gap: 18px; padding: 20px 0; border-bottom: 1px solid rgba(241,245,249,0.16); }
+  .svc-services li:last-child { border-bottom: 1px solid rgba(241,245,249,0.45); }
+  .svc-services span { font-family: 'Fraunces', Georgia, serif; font-size: 28px; font-weight: 400; letter-spacing: -0.01em; color: #F8FAFC; font-variation-settings: "opsz" 60; }
+  .svc-services small { font-family: 'Roboto Mono', monospace; font-size: 11px; color: var(--sky); text-align: right; letter-spacing: 0.03em; }
+  .svc-path { margin: 0 0 64px; }
+  .svc-close { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: 56px; align-items: center; }
+  .svc-close-cta { display: flex; flex-direction: column; align-items: flex-start; gap: 16px; }
+  .svc-fine { font-family: 'Roboto Mono', monospace; font-size: 11px; line-height: 1.6; color: var(--slate); letter-spacing: 0.03em; }
   @media (max-width: 900px) {
-    .svc-open, .svc-offer { grid-template-columns: 1fr; gap: 28px; }
+    .svcb { padding: 60px 0; }
+    .svcb.open .svc-open, .svc-offer, .svc-close { grid-template-columns: 1fr; gap: 30px; }
+    .svcb.open .svc-open-text { padding-bottom: 0; }
+    .svc-shot.float { margin-bottom: -40px; }
     .svc-offer.flip .svc-offer-text { order: 1; } .svc-offer.flip .svc-shot { order: 2; }
-    h2.svc-display { font-size: 40px; } h3.svc-display.sm { font-size: 30px; }
-    .svc-proof { grid-template-columns: 1fr 1fr; }
+    h2.svc-display { font-size: 42px; } h3.svc-display.sm { font-size: 32px; }
+    .svc-wm { font-size: 88px; }
+    .svc-proof { grid-template-columns: 1fr 1fr; padding-top: 76px; row-gap: 28px; }
     .svc-proof div:nth-child(3) { border-left: none; padding-left: 0; }
-    .svc-proof div { border-top: 1px solid var(--border); } .svc-proof div:nth-child(-n+2) { border-top: none; }
+    .svc-proof dt { font-size: 48px; }
     .svc-services li { flex-direction: column; align-items: flex-start; gap: 4px; }
     .svc-services small { text-align: left; }
   }
@@ -628,34 +659,40 @@
 <!-- ============ SERVICES (how to engage) ============ -->
 <div class="view" id="view-services" style="display:none">
 <section id="svc">
-  <div class="wrap">
 
-    <!-- opening: statement + the product, live -->
-    <div class="svc-open">
+  <!-- ░ opening band ░ -->
+  <div class="svcb dark open">
+    <div class="wrap svc-open">
       <div class="svc-open-text">
         <h2 class="svc-display">Deploy Trellis around <em>one</em> high-value mission.</h2>
-        <p class="how2-lead">Every engagement begins as a single mission on your own data, scoped to a question you already care about. You see a working answer with its evidence before committing to anything larger.</p>
-        <div class="svc-ctas"><a class="btn btn-primary" href="#request">Book a scoping call</a><a class="svc-textlink" href="https://app.trellis-intelligence.com" target="_blank" rel="noopener">See a live mission →</a></div>
+        <p class="svc-lead">Every engagement begins as a single mission on your own data, scoped to a question you already care about. You see a working answer with its evidence before committing to anything larger.</p>
+        <div class="svc-ctas"><a class="svc-btn" href="#request">Book a scoping call</a><a class="svc-textlink" href="https://app.trellis-intelligence.com" target="_blank" rel="noopener">See a live mission →</a></div>
       </div>
-      <figure class="svc-shot hero">
-        <div class="frame"><span></span><span></span><span></span></div>
+      <figure class="svc-shot float">
+        <div class="frame"><span></span><span></span><span></span><em>app.trellis-intelligence.com</em></div>
         <img src="assets/svc_mission.jpg" alt="The Trellis console: the US bicycle supply-chain mission, its data plan and the datalake at a glance" loading="lazy">
-        <figcaption>Live — the bicycle supply-chain mission, as it runs today at app.trellis-intelligence.com.</figcaption>
       </figure>
     </div>
+  </div>
 
-    <!-- proof strip -->
-    <dl class="svc-proof">
-      <div><dt>7</dt><dd>live missions on one framework</dd></div>
-      <div><dt>44,990</dt><dd>objects in the largest graph</dd></div>
-      <div><dt>181,685</dt><dd>connections between them</dd></div>
-      <div><dt>1 : 1</dt><dd>every answer, its evidence</dd></div>
-    </dl>
+  <!-- ░ proof ░ -->
+  <div class="svcb paper proof">
+    <div class="wrap">
+      <dl class="svc-proof">
+        <div><dt>7</dt><dd>live missions on one framework</dd></div>
+        <div><dt>44,990</dt><dd>objects in the largest graph</dd></div>
+        <div><dt>181,685</dt><dd>connections between them</dd></div>
+        <div><dt>1:1</dt><dd>every answer, its evidence</dd></div>
+      </dl>
+      <p class="svc-caption">Live — the bicycle supply-chain mission above, as it runs today.</p>
+    </div>
+  </div>
 
-    <!-- 01 -->
-    <article class="svc-offer">
+  <!-- ░ 01 ░ -->
+  <div class="svcb cream">
+    <div class="wrap svc-offer">
       <div class="svc-offer-text">
-        <span class="svc-no">01</span>
+        <span class="svc-wm">01</span>
         <h3 class="svc-display sm">Mission pilot</h3>
         <p class="svc-promise">One mission, working, in weeks. Fixed scope, fixed fee.</p>
         <ul class="svc-list">
@@ -664,18 +701,20 @@
           <li>The sources that mission needs, connected and checked.</li>
           <li>Nothing to install or procure while you are still deciding.</li>
         </ul>
-        <p class="svc-keep">You keep the mission configuration, the connected sources and every answer produced.</p>
+        <p class="svc-keep"><b>You keep</b> the mission configuration, the connected sources and every answer produced.</p>
       </div>
       <figure class="svc-shot">
         <img src="assets/svc_readiness.jpg" alt="Question readiness: each question group graded on the data that has actually arrived" loading="lazy">
-        <figcaption>Week 3 of a pilot — each question group graded on the data that actually arrived, with what it still needs.</figcaption>
+        <figcaption><b>Week 3 of a pilot.</b> Each question group graded on the data that actually arrived, with what it still needs.</figcaption>
       </figure>
-    </article>
+    </div>
+  </div>
 
-    <!-- 02 -->
-    <article class="svc-offer flip">
+  <!-- ░ 02 ░ -->
+  <div class="svcb white two">
+    <div class="wrap svc-offer flip">
       <div class="svc-offer-text">
-        <span class="svc-no">02</span>
+        <span class="svc-wm">02</span>
         <h3 class="svc-display sm">Enterprise deployment</h3>
         <p class="svc-promise">A proven mission into daily use, in your environment.</p>
         <ul class="svc-list">
@@ -684,18 +723,20 @@
           <li>The operational handover, so your own team owns it.</li>
           <li>Your infrastructure or cloud tenancy — or managed by us as a subscription.</li>
         </ul>
-        <p class="svc-keep">Scoped per deployment. No platform licence to renew; nothing stops working if an engagement ends.</p>
+        <p class="svc-keep"><b>Scoped per deployment.</b> No platform licence to renew; nothing stops working if an engagement ends.</p>
       </div>
       <figure class="svc-shot">
         <img src="assets/svc_explorer.jpg" alt="The ontology explorer: an alert opened to the objects it was built from, two levels up" loading="lazy">
-        <figcaption>Any object, opened to the objects it was computed from — the lineage a reviewer, or a regulator, can follow.</figcaption>
+        <figcaption><b>Any object, opened to what it was computed from.</b> The lineage a reviewer, or a regulator, can follow.</figcaption>
       </figure>
-    </article>
+    </div>
+  </div>
 
-    <!-- 03 -->
-    <article class="svc-offer">
+  <!-- ░ 03 ░ -->
+  <div class="svcb dark">
+    <div class="wrap svc-offer">
       <div class="svc-offer-text">
-        <span class="svc-no">03</span>
+        <span class="svc-wm">03</span>
         <h3 class="svc-display sm">Specialized advisory</h3>
         <p class="svc-promise">Assurance, evaluation and security for AI systems — yours or anyone's.</p>
         <p class="svc-keep">Independent of the platform. Led by practitioners who have developed, evaluated and assured AI for safety-critical and regulated environments, where an answer has to survive review.</p>
@@ -707,47 +748,55 @@
         <li><span>Red teaming</span><small>prompt injection · data leakage · agent misuse</small></li>
         <li><span>Secure-design review</span></li>
       </ul>
-    </article>
-
-    <!-- the path of an engagement -->
-    <div class="svc-path">
-      <div class="svc-path-head"><span class="legend">How an engagement runs</span><span class="svc-path-note">weeks, not quarters — and you keep what was built at every stop</span></div>
-      <ol class="svc-stops">
-        <li><span class="dot"></span><span class="when">Day 1</span><strong>Scoping call</strong><p>Pick the one question worth answering, and the sources it needs.</p></li>
-        <li class="major"><span class="dot"></span><span class="when">Weeks</span><strong>Mission pilot</strong><p>Fixed scope, fixed fee. One mission on representative data, built with your team watching.</p></li>
-        <li><span class="dot"></span><span class="when">Decision</span><strong>Continue · extend · stop</strong><p>Into production, a second mission, or stop. You keep what was built either way.</p></li>
-        <li class="major"><span class="dot"></span><span class="when">Months</span><strong>Enterprise deployment</strong><p>Into daily use in your environment, with the handover so your team owns it.</p></li>
-      </ol>
     </div>
+  </div>
 
-    <!-- how you run it -->
-    <div class="svc-run">
-      <div class="svc-run-head"><span class="legend">How you run it</span><span class="svc-path-note">the same software, delivered whichever way suits your security posture and your procurement</span></div>
-      <div class="svc-run-grid">
-        <div class="svc-mode">
-          <div class="pict"><div class="boundary you"><span class="bl">your boundary</span><div class="node">Trellis</div><div class="node data">your data</div></div></div>
-          <h3>In your environment</h3>
-          <p>Deployed on your infrastructure or your cloud tenancy. <b>Your data never leaves your boundary</b> — open-source-first and cloud-portable, so nothing is tied to infrastructure of ours.</p>
-        </div>
-        <div class="svc-mode">
-          <div class="pict"><div class="boundary us"><span class="bl">run by us</span><div class="node">Trellis</div></div><div class="link"></div><div class="boundary you small"><span class="bl">you</span><div class="node data">answers</div></div></div>
-          <h3>Managed for you</h3>
-          <p>We host and run the mission as a subscription, so your team gets the answers without standing up anything. Suited to smaller teams and early pilots.</p>
-        </div>
-        <div class="svc-mode">
-          <div class="pict"><div class="boundary pilot"><span class="bl">pilot · representative data</span><div class="node">Trellis</div><div class="node data">sample</div></div></div>
-          <h3>Inside a pilot</h3>
-          <p>We run it end to end on representative data while you decide. If you continue, it moves to whichever option suits you: self-hosted or managed.</p>
+  <!-- ░ how it runs ░ -->
+  <div class="svcb cream">
+    <div class="wrap">
+      <div class="svc-path">
+        <div class="svc-path-head"><span class="legend">How an engagement runs</span><span class="svc-path-note">weeks, not quarters — and you keep what was built at every stop</span></div>
+        <ol class="svc-stops">
+          <li><span class="dot"></span><span class="when">Day 1</span><strong>Scoping call</strong><p>Pick the one question worth answering, and the sources it needs.</p></li>
+          <li class="major"><span class="dot"></span><span class="when">Weeks</span><strong>Mission pilot</strong><p>Fixed scope, fixed fee. One mission on representative data, built with your team watching.</p></li>
+          <li><span class="dot"></span><span class="when">Decision</span><strong>Continue · extend · stop</strong><p>Into production, a second mission, or stop. You keep what was built either way.</p></li>
+          <li class="major"><span class="dot"></span><span class="when">Months</span><strong>Enterprise deployment</strong><p>Into daily use in your environment, with the handover so your team owns it.</p></li>
+        </ol>
+      </div>
+      <div class="svc-run">
+        <div class="svc-run-head"><span class="legend">How you run it</span><span class="svc-path-note">the same software, delivered whichever way suits your security posture and your procurement</span></div>
+        <div class="svc-run-grid">
+          <div class="svc-mode">
+            <div class="pict"><div class="boundary you"><span class="bl">your boundary</span><div class="node">Trellis</div><div class="node data">your data</div></div></div>
+            <h3>In your environment</h3>
+            <p>Deployed on your infrastructure or your cloud tenancy. <b>Your data never leaves your boundary</b> — open-source-first and cloud-portable, so nothing is tied to infrastructure of ours.</p>
+          </div>
+          <div class="svc-mode">
+            <div class="pict"><div class="boundary us"><span class="bl">run by us</span><div class="node">Trellis</div></div><div class="link"></div><div class="boundary you small"><span class="bl">you</span><div class="node data">answers</div></div></div>
+            <h3>Managed for you</h3>
+            <p>We host and run the mission as a subscription, so your team gets the answers without standing up anything. Suited to smaller teams and early pilots.</p>
+          </div>
+          <div class="svc-mode">
+            <div class="pict"><div class="boundary pilot"><span class="bl">pilot · representative data</span><div class="node">Trellis</div><div class="node data">sample</div></div></div>
+            <h3>Inside a pilot</h3>
+            <p>We run it end to end on representative data while you decide. If you continue, it moves to whichever option suits you: self-hosted or managed.</p>
+          </div>
         </div>
       </div>
     </div>
+  </div>
 
-    <div class="svc-foot">
-      <div><span class="k">Built to be defensible</span><p>Every answer arrives with its evidence, access stays scoped to what the work requires, and your data stays inside your boundary — so a reviewer can follow how an answer was reached instead of taking anyone's word for it.</p></div>
-      <div><span class="k">Proven across missions</span><p>Aerospace and aviation, trade and supply-chain intelligence, patent and IP reasoning, and weather-model evaluation run on this platform and this engagement model — see <a href="#usecases">Use cases</a>.</p></div>
-      <div class="svc-foot-cta"><span class="k">Next step</span><p>A scoping call to pick the one question worth answering.</p><a class="btn btn-primary" href="#request">Book a scoping call</a></div>
+  <!-- ░ close ░ -->
+  <div class="svcb dark close">
+    <div class="wrap svc-close">
+      <div>
+        <h3 class="svc-display sm">Start with a scoping call.</h3>
+        <p class="svc-lead">One question worth answering, the data it needs, and a fixed-fee pilot measured in weeks. Aerospace, trade and supply chain, patents and weather-model evaluation already run this way — see <a href="#usecases">Use cases</a>.</p>
+      </div>
+      <div class="svc-close-cta"><a class="svc-btn" href="#request">Book a scoping call</a><span class="svc-fine">Every answer with its evidence · access scoped to the work · your data inside your boundary</span></div>
     </div>
   </div>
+
 </section>
 </div><!-- /view-services -->
 
