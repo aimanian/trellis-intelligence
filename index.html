@@ -370,6 +370,63 @@
     .how2-schematic .items.cells { grid-template-columns: repeat(2, 1fr); }
     .how2-schematic .rail span { max-width: 200px; }
   }
+
+  /* ---- Services: an engagement path, a comparison table, three pictograms ---- */
+  .svc-path { margin: 0 0 56px; }
+  .svc-path-head, .svc-run-head { display: flex; align-items: baseline; gap: 16px; flex-wrap: wrap; border-top: 1px solid var(--text); padding-top: 12px; margin-bottom: 26px; }
+  .svc-path-head .legend, .svc-run-head .legend, .svc-table .legend { font-family: 'Roboto Mono', monospace; font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--text); }
+  .svc-path-note { font-size: 13px; color: var(--text-mute); font-style: italic; }
+  .svc-stops { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; position: relative; }
+  .svc-stops::before { content: ""; position: absolute; left: 6px; right: 6px; top: 7px; height: 0; border-top: 1px dashed var(--text-mute); }
+  .svc-stops li { position: relative; padding-top: 24px; }
+  .svc-stops .dot { position: absolute; left: 0; top: 0; width: 15px; height: 15px; border-radius: 50%; background: var(--bg); border: 2px solid var(--accent); box-sizing: border-box; }
+  .svc-stops li.major .dot { background: var(--accent); }
+  .svc-stops .when { display: block; font-family: 'Roboto Mono', monospace; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); margin-bottom: 6px; }
+  .svc-stops strong { display: block; font-size: 17px; line-height: 1.25; margin-bottom: 6px; letter-spacing: -0.01em; }
+  .svc-stops li.major strong { font-size: 19px; }
+  .svc-stops p { margin: 0; font-size: 14px; line-height: 1.55; color: var(--text-mute); }
+  .svc-table-wrap { overflow-x: auto; margin: 0 0 56px; }
+  .svc-table { width: 100%; border-collapse: collapse; border-top: 1px solid var(--text); border-bottom: 1px solid var(--text); font-size: 14px; line-height: 1.5; min-width: 760px; }
+  .svc-table th, .svc-table td { text-align: left; vertical-align: top; padding: 16px 18px 16px 0; border-bottom: 1px solid var(--border); }
+  .svc-table thead th { padding-top: 18px; padding-bottom: 18px; font-size: 18px; letter-spacing: -0.01em; line-height: 1.2; border-bottom: 1px solid var(--text); }
+  .svc-table thead th .n { display: block; font-family: 'Roboto Mono', monospace; font-size: 12px; font-weight: 700; color: var(--accent); margin-bottom: 8px; }
+  .svc-table thead th small { display: block; font-size: 12.5px; font-weight: 400; color: var(--text-mute); margin-top: 4px; }
+  .svc-table thead th:nth-child(2) .n { color: var(--accent); } .svc-table thead th:nth-child(3) .n { color: var(--accent-3); } .svc-table thead th:nth-child(4) .n { color: var(--accent-2); }
+  .svc-table tbody th { font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--text-mute); width: 16%; padding-top: 19px; }
+  .svc-table td { width: 28%; color: var(--text); }
+  .svc-table tbody tr:last-child th, .svc-table tbody tr:last-child td { border-bottom: none; }
+  .svc-table td b { color: var(--accent); }
+  .svc-run { margin: 0 0 48px; }
+  .svc-run-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 36px; }
+  .svc-mode h3 { margin: 16px 0 6px; font-size: 18px; letter-spacing: -0.01em; }
+  .svc-mode p { margin: 0; font-size: 14px; line-height: 1.55; color: var(--text-mute); }
+  .svc-mode p b { color: var(--text); }
+  .pict { height: 150px; display: flex; align-items: center; gap: 0; border-bottom: 1px solid var(--border); padding-bottom: 14px; }
+  .boundary { position: relative; flex: 1; height: 112px; border: 1.5px dashed var(--text); border-radius: 6px; display: flex; align-items: center; justify-content: center; gap: 10px; padding: 14px 12px 8px; background: var(--bg-card); }
+  .boundary.you { border-color: var(--accent); }
+  .boundary.us { border-color: var(--accent-3); border-style: solid; }
+  .boundary.pilot { border-color: var(--accent-2); }
+  .boundary.small { flex: 0 0 34%; }
+  .boundary .bl { position: absolute; top: -8px; left: 10px; padding: 0 6px; background: var(--bg); font-family: 'Roboto Mono', monospace; font-size: 10px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-mute); white-space: nowrap; }
+  .boundary .node { font-size: 12.5px; font-weight: 700; color: #fff; background: var(--accent); border-radius: 4px; padding: 7px 10px; }
+  .boundary .node.data { background: transparent; color: var(--text); border: 1px solid var(--text); font-weight: 600; }
+  .boundary.us .node { background: var(--accent-3); }
+  .boundary.pilot .node { background: var(--accent-2); }
+  .pict .link { flex: 0 0 26px; height: 0; border-top: 1.5px dashed var(--accent-3); position: relative; }
+  .pict .link::after { content: ""; position: absolute; right: -1px; top: -4px; border: 4px solid transparent; border-left: 6px solid var(--accent-3); }
+  .svc-foot { display: grid; grid-template-columns: repeat(3, 1fr); gap: 36px; border-top: 1px solid var(--text); padding-top: 22px; }
+  .svc-foot .k { display: block; font-size: 11px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent); margin-bottom: 8px; }
+  .svc-foot p { margin: 0; font-size: 14px; line-height: 1.6; color: var(--text-mute); }
+  .svc-foot a { color: var(--accent); }
+  @media (max-width: 900px) {
+    .svc-stops { grid-template-columns: 1fr 1fr; gap: 24px; }
+    .svc-stops::before { display: none; }
+    .svc-run-grid, .svc-foot { grid-template-columns: 1fr; gap: 28px; }
+    .svc-table { min-width: 640px; }
+  }
+  .svc-scroll-hint { display: none; font-family: 'Roboto Mono', monospace; font-size: 11px; color: var(--text-mute); margin-bottom: 8px; }
+  @media (max-width: 900px) { .svc-scroll-hint { display: block; } }
+  @media (max-width: 520px) { .svc-stops { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
@@ -521,34 +578,98 @@
 
 <!-- ============ SERVICES (how to engage) ============ -->
 <div class="view" id="view-services" style="display:none">
-<section>
+<section id="svc">
   <div class="wrap">
-    <div class="sec-eyebrow">Services</div>
-    <h2>Deploy Trellis around one high-value mission
-      <span class="sub">Every engagement begins as a single mission on your own data, scoped to a question you already care about. You see a working answer with its evidence before committing to anything larger.</span></h2>
-
-    <div class="cap-grid" style="grid-template-columns:repeat(3,1fr)">
-      <div class="cap-card"><div class="stepno">01</div><div class="k">Mission pilot</div><h3>One mission, working</h3><p>Fixed scope and fixed fee. We stand up a single mission on representative data and hand you a working system that answers real questions with citations — not a slide deck about one. Includes connecting the sources that mission needs.</p></div>
-      <div class="cap-card"><div class="stepno">02</div><div class="k">Enterprise deployment</div><h3>Into production, in your environment</h3><p>Taking a proven mission into daily use: integration with the systems you already run, configuration for additional missions, custom agents built against your data, and the operational handover so your own team owns it.</p></div>
-      <div class="cap-card"><div class="stepno">03</div><div class="k">Specialized advisory</div><h3>Assurance, evaluation, security</h3><p>AI assurance and evaluation, explainability and risk frameworks, governance and readiness review, and adversarial testing of AI systems — red teaming for prompt injection, data leakage and agent misuse, with secure-design review. Available independently of the platform.</p></div>
+    <div class="how2-head">
+      <h2 class="how2-title">Deploy Trellis around<br>one high-value mission.</h2>
+      <p class="how2-lead">Every engagement begins as a single mission on your own data, scoped to a question you already care about. You see a working answer with its evidence before committing to anything larger.</p>
     </div>
 
-    <div class="about-grid" style="margin-top:16px">
-      <div class="about-card"><div class="k">Who does the work</div><p>Led by practitioners with extensive experience developing, evaluating and assuring AI for safety-critical and regulated environments — where an answer has to arrive with its evidence and survive review.</p></div>
-      <div class="about-card"><div class="k">Built to be defensible</div><p>The same discipline runs through the platform itself. Every answer arrives with the evidence behind it, access stays scoped to what the work actually requires, and your data stays inside your boundary — so a reviewer, or a regulator, can follow how an answer was reached instead of taking anyone's word for it.</p></div>
-      <div class="about-card"><div class="k">How engagements run</div><p>A scoping call to pick the one question worth answering. A pilot measured in weeks, on your infrastructure, with your team watching it get built. Then a decision — continue, extend to a second mission, or stop. You keep what was built either way.</p></div>
-      <div class="about-card"><div class="k">What you keep</div><p>The mission configuration, the connected sources and the answers it produces are yours. Nothing is locked to infrastructure of ours, and nothing stops working if an engagement ends.</p></div>
+    <!-- the path of an engagement -->
+    <div class="svc-path" aria-label="How an engagement runs">
+      <div class="svc-path-head"><span class="legend">How an engagement runs</span><span class="svc-path-note">weeks, not quarters — and you keep what was built at every stop</span></div>
+      <ol class="svc-stops">
+        <li><span class="dot"></span><span class="when">Day 1</span><strong>Scoping call</strong><p>Pick the one question worth answering, and the sources it needs.</p></li>
+        <li class="major"><span class="dot"></span><span class="when">Weeks</span><strong>Mission pilot</strong><p>Fixed scope, fixed fee. One mission on representative data, built with your team watching, answering real questions with citations.</p></li>
+        <li><span class="dot"></span><span class="when">Decision</span><strong>Continue · extend · stop</strong><p>Continue into production, extend to a second mission, or stop. You keep what was built either way.</p></li>
+        <li class="major"><span class="dot"></span><span class="when">Months</span><strong>Enterprise deployment</strong><p>Into daily use in your environment: integration, more missions, custom agents, and the handover so your team owns it.</p></li>
+      </ol>
     </div>
 
-    <h2 style="margin-top:46px">How you run it
-      <span class="sub">The same software, delivered whichever way suits your security posture and your procurement.</span></h2>
-    <div class="val-grid" style="margin-bottom:0">
-      <div class="val-card" style="border-left-color:var(--accent)"><div class="h" style="color:var(--accent)">In your environment</div><p>Deployed on your infrastructure or your cloud tenancy. <b>Your data never leaves your boundary</b> — open-source-first and cloud-portable, so nothing is tied to infrastructure of ours and there is no platform licence to renew.</p></div>
-      <div class="val-card" style="border-left-color:var(--accent-3)"><div class="h" style="color:var(--accent-3)">Managed for you</div><p>We host and run the mission for you as a subscription, so your team gets the answers without standing up anything. Suited to smaller teams and early pilots; offered per engagement today rather than as a self-serve product.</p></div>
-      <div class="val-card" style="border-left-color:var(--accent-2)"><div class="h" style="color:var(--accent-2)">Inside a pilot</div><p>During a pilot we run it end to end on representative data — nothing for you to install or procure while you are still deciding. If you continue, it moves to whichever of the two options above suits you — self-hosted or managed.</p></div>
+    <!-- the three offers, side by side -->
+    <div class="svc-table-wrap">
+      <div class="svc-scroll-hint">scroll sideways to compare the three offers →</div>
+      <table class="svc-table">
+        <thead>
+          <tr>
+            <th scope="col"><span class="legend">The three offers</span></th>
+            <th scope="col"><span class="n">01</span>Mission pilot<small>One mission, working</small></th>
+            <th scope="col"><span class="n">02</span>Enterprise deployment<small>Into production, in your environment</small></th>
+            <th scope="col"><span class="n">03</span>Specialized advisory<small>Assurance, evaluation, security</small></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">What it is</th>
+            <td>A single mission stood up on representative data — a working system, not a slide deck about one.</td>
+            <td>A proven mission taken into daily use, integrated with the systems you already run.</td>
+            <td>Independent expert work on AI systems, yours or anyone's. Available without the platform.</td>
+          </tr>
+          <tr>
+            <th scope="row">What you get</th>
+            <td>Real questions answered with citations; the sources that mission needs, connected.</td>
+            <td>Integration, configuration for additional missions, custom agents built against your data, operational handover.</td>
+            <td>AI assurance and evaluation · explainability and risk frameworks · governance and readiness review · red teaming for prompt injection, data leakage and agent misuse · secure-design review.</td>
+          </tr>
+          <tr>
+            <th scope="row">Where it runs</th>
+            <td>End to end by us, on representative data — nothing to install while you decide.</td>
+            <td>Your infrastructure or your cloud tenancy; or managed by us as a subscription.</td>
+            <td>Wherever your systems are.</td>
+          </tr>
+          <tr>
+            <th scope="row">Commercials</th>
+            <td><b>Fixed scope, fixed fee.</b></td>
+            <td>Scoped per deployment; no platform licence to renew.</td>
+            <td>Per engagement.</td>
+          </tr>
+          <tr>
+            <th scope="row">You keep</th>
+            <td colspan="2">The mission configuration, the connected sources and every answer produced. Nothing is locked to infrastructure of ours; nothing stops working if an engagement ends.</td>
+            <td>The findings, the frameworks and the test evidence.</td>
+          </tr>
+        </tbody>
+      </table>
     </div>
 
-    <p class="intro" style="margin-top:34px">Aerospace and aviation, trade and supply-chain intelligence, patent and IP reasoning, and weather-model evaluation all run on the same platform and the same engagement model — see <a href="#usecases" style="color:var(--accent)">Use cases</a> for working examples in each.</p>
+    <!-- how you run it: three pictograms -->
+    <div class="svc-run">
+      <div class="svc-run-head"><span class="legend">How you run it</span><span class="svc-path-note">the same software, delivered whichever way suits your security posture and your procurement</span></div>
+      <div class="svc-run-grid">
+        <div class="svc-mode">
+          <div class="pict"><div class="boundary you"><span class="bl">your boundary</span><div class="node">Trellis</div><div class="node data">your data</div></div></div>
+          <h3>In your environment</h3>
+          <p>Deployed on your infrastructure or your cloud tenancy. <b>Your data never leaves your boundary</b> — open-source-first and cloud-portable, so nothing is tied to infrastructure of ours and there is no platform licence to renew.</p>
+        </div>
+        <div class="svc-mode">
+          <div class="pict"><div class="boundary us"><span class="bl">run by us</span><div class="node">Trellis</div></div><div class="link"></div><div class="boundary you small"><span class="bl">you</span><div class="node data">answers</div></div></div>
+          <h3>Managed for you</h3>
+          <p>We host and run the mission as a subscription, so your team gets the answers without standing up anything. Suited to smaller teams and early pilots; offered per engagement today rather than as a self-serve product.</p>
+        </div>
+        <div class="svc-mode">
+          <div class="pict"><div class="boundary pilot"><span class="bl">pilot · representative data</span><div class="node">Trellis</div><div class="node data">sample</div></div></div>
+          <h3>Inside a pilot</h3>
+          <p>During a pilot we run it end to end on representative data — nothing for you to install or procure while you are still deciding. If you continue, it moves to whichever option suits you: self-hosted or managed.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- the fine print that matters -->
+    <div class="svc-foot">
+      <div><span class="k">Who does the work</span><p>Practitioners with extensive experience developing, evaluating and assuring AI for safety-critical and regulated environments — where an answer has to arrive with its evidence and survive review.</p></div>
+      <div><span class="k">Built to be defensible</span><p>The same discipline runs through the platform. Every answer arrives with its evidence, access stays scoped to what the work requires, and your data stays inside your boundary — so a reviewer, or a regulator, can follow how an answer was reached.</p></div>
+      <div><span class="k">Proven across missions</span><p>Aerospace and aviation, trade and supply-chain intelligence, patent and IP reasoning, and weather-model evaluation run on this platform and this engagement model — see <a href="#usecases">Use cases</a> for working examples.</p></div>
+    </div>
   </div>
 </section>
 </div><!-- /view-services -->
