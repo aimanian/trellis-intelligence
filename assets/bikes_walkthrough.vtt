@@ -1,16 +1,25 @@
 WEBVTT
 
-00:00:00.500 --> 00:00:10.169
-This is Trellis, running the US bicycle supply-chain mission. It starts with the mission itself and twenty analytical questions. Everything that follows is derived from them.
+00:00:00.600 --> 00:00:17.160
+Trellis is a reasoning layer that sits between an organization's data and its decisions. It connects sources that were never designed to work together, reasons across them, and answers questions in plain language, with the evidence behind every claim.
 
-00:00:11.269 --> 00:00:25.970
-Step two: the data those questions need. The agent proposed twelve public sources, from UN Comtrade to Federal Register tariff notices. Each one shows why it is needed, which questions it serves, and what it still needs before it can be trusted.
+00:00:18.660 --> 00:00:32.700
+It works the same way for any mission. You describe what you need to know and point it at your data. Trellis assembles the sources, grades whether they are enough, and keeps every answer traceable to where it came from.
 
-00:00:27.070 --> 00:00:38.055
-Step three asks a plain question: is the data enough? Every question group is graded on the data that actually arrived, ready, partial, or blocked, with the action that moves it forward.
+00:00:34.200 --> 00:00:46.488
+Here is one example: the US bicycle supply chain. Where do the parts come from, how concentrated are those origins, and which tariff changes or recalls actually touch a given company?
 
-00:00:39.155 --> 00:00:50.833
-The advisor sits beside every step. Ask it for a check-in and it tells you what is in place, what needs your decision, and offers the next actions as buttons. Every number it uses is checked against the facts.
+00:00:47.988 --> 00:00:56.652
+It starts with the questions. Twenty of them, in eight groups, written by the analyst. Everything else is derived from those.
 
-00:00:51.933 --> 00:01:12.670
-Finally, a real question: rank every component by how concentrated its origins are. The answer comes back as a table and a chart. Derailleurs come first, with ninety-one percent of imports from just two countries. And underneath sits the exact trace of how it was computed. One framework, pointed at one mission, with the evidence behind every answer.
+00:00:57.952 --> 00:01:09.448
+From the questions, Trellis proposes the data: twelve public sources, from UN trade statistics to tariff notices in the Federal Register, each with its reason for being there.
+
+00:01:10.748 --> 00:01:15.980
+Then it asks whether that data is enough, group by group, and says what is still missing.
+
+00:01:17.280 --> 00:01:27.648
+An advisor sits alongside. Ask it for a check-in and it tells you where things stand and offers the next steps, with every number checked against the facts.
+
+00:01:28.948 --> 00:01:49.684
+And finally, a real question: which components depend on the fewest origins? Derailleurs come first, with ninety-one percent of imports from just two countries. The answer arrives with its chart, and the trace of how it was computed. That is Trellis. One framework, pointed at your mission.
