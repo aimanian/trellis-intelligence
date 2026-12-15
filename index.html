@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Trellis — the reasoning framework for mission-driven intelligence</title>
+<title>Trellis Intelligence — AI-Powered Decision Intelligence</title>
 <meta name="description" content="Trellis Intelligence turns fragmented operational data — records, documents, voice, sensors — into one connected, explainable reasoning graph. Four live demos on real data: aviation, patents, weather, and health.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -627,6 +627,50 @@
     .lm-footer-grid { grid-template-columns: 1fr 1fr; }
     .lm-h2 { font-size: 32px; }
   }
+
+  /* ---- Home v3: one message per section ---- */
+  .lm-hero h1 { font-size: 56px; text-transform: none; letter-spacing: -0.03em; font-weight: 800; line-height: 1.02; }
+  .lm-tagline { margin-top: 26px !important; font-size: 13px !important; letter-spacing: 0.14em; text-transform: uppercase; color: var(--slate) !important; font-weight: 700; }
+  .lm-vizwrap { background: rgba(255,255,255,0.03); border: 1px solid rgba(241,245,249,0.10); border-radius: 10px; padding: 18px; }
+  .lm-viz { display: block; width: 100%; height: auto; }
+  .lm-viz .wires path { stroke-dasharray: 6 6; animation: lmflow 2.4s linear infinite; }
+  .lm-viz .wires.out path { animation-duration: 1.8s; }
+  .lm-viz .pulse { transform-origin: 300px 160px; animation: lmpulse 2.8s ease-out infinite; }
+  @keyframes lmflow { to { stroke-dashoffset: -24; } }
+  @keyframes lmpulse { 0% { transform: scale(1); opacity: .8; } 100% { transform: scale(1.45); opacity: 0; } }
+  @media (prefers-reduced-motion: reduce) { .lm-viz .wires path, .lm-viz .pulse { animation: none; } }
+  .lm-three { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; margin: 10px 0 34px; border-top: 1px solid var(--text); padding-top: 32px; }
+  .lm-three .n { font-family: 'Roboto Mono', monospace; font-size: 12px; font-weight: 700; color: var(--accent-2); }
+  .lm-three h3 { margin: 12px 0 10px; font-size: 24px; letter-spacing: -0.01em; }
+  .lm-three p { margin: 0; font-size: 15px; line-height: 1.6; color: var(--text-mute); }
+  .lm-why { display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; margin: 36px 0 30px; }
+  .lm-why div { border-top: 1px solid rgba(241,245,249,0.25); padding-top: 18px; }
+  .lm-why h3 { margin: 0 0 8px; font-size: 17px; color: #F8FAFC; } .lm-why p { margin: 0; font-size: 14px; line-height: 1.55; color: var(--slate); }
+  .lm-ind { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .lm-ind div { background: var(--bg); border: 1px solid var(--border); border-radius: 8px; padding: 22px 22px 20px; border-top: 3px solid var(--accent); }
+  .lm-ind h3 { margin: 0 0 6px; font-size: 17px; } .lm-ind p { margin: 0; font-size: 14px; color: var(--text-mute); }
+  .lm-demo { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 48px; align-items: center; margin-top: 30px; }
+  .uc-video.home figcaption { color: var(--slate); border: none; padding: 0; font-family: 'Roboto Mono', monospace; font-size: 11px; letter-spacing: 0.04em; margin-top: 10px; }
+  .lm-demo-k { font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--gold); font-weight: 700; margin-bottom: 8px; }
+  .lm-demo-side h3 { margin: 0 0 10px; font-size: 26px; color: #F8FAFC; letter-spacing: -0.01em; }
+  .lm-demo-side > p { margin: 0 0 18px; font-size: 15px; line-height: 1.6; color: #CBD5E1; }
+  .lm-demo-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 0 0 16px; }
+  .lm-demo-stats dt { font-size: 30px; font-weight: 800; letter-spacing: -0.02em; color: #F8FAFC; line-height: 1; } .lm-demo-stats dd { margin: 4px 0 0; font-size: 12px; color: var(--slate); }
+  .lm-ask { background: rgba(255,255,255,0.05); border: 1px solid rgba(241,245,249,0.14); border-radius: 8px; padding: 12px 14px; font-size: 14px; color: #F1F5F9; margin-bottom: 20px; font-style: italic; }
+  .lm-ask span { display: block; font-style: normal; font-size: 10.5px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--sky); font-weight: 700; margin-bottom: 4px; }
+  .lm-demo-side .lm-ctas { margin-top: 0; align-items: center; }
+  .lm-shot.evidence { margin: 44px auto 0; max-width: 880px; } .lm-shot.evidence figcaption { text-align: center; margin-top: 10px; font-size: 12.5px; color: var(--slate); }
+  .lmb.principle { text-align: center; padding: 96px 0; }
+  .lm-principle .lm-h2 { text-align: center; max-width: 18ch; margin: 0 auto 14px; font-size: 44px; }
+  .lm-principle p { margin: 0 0 18px; font-size: 16px; color: var(--text-mute); letter-spacing: 0.02em; }
+  .lmb.dark.cta { background: linear-gradient(170deg, var(--n1) 0%, var(--n0) 100%); border-top: 1px solid var(--gold); padding: 84px 0; }
+  .lm-cta2 { max-width: 760px; } .lm-cta2 p { font-size: 17px; line-height: 1.6; color: #CBD5E1; margin: 0; }
+  @media (max-width: 900px) {
+    .lm-hero h1 { font-size: 40px; }
+    .lm-three, .lm-why, .lm-ind, .lm-demo, .lm-demo-stats { grid-template-columns: 1fr; }
+    .lm-ind { grid-template-columns: 1fr 1fr; } .lm-why { gap: 18px; }
+    .lm-principle .lm-h2 { font-size: 32px; }
+  }
 </style>
 </head>
 <body>
@@ -636,11 +680,12 @@
     <a class="brand" href="#home" data-view="home"><span class="dot"></span>Trellis<small>Intelligence LLC</small></a>
     <div class="navlinks">
       <a data-view="home" href="#home">Home</a>
-      <a data-view="solution" href="#solution">Capabilities</a>
+      <a data-view="solution" href="#solution">Solution</a>
+      <a data-view="benefits" href="#benefits">Benefits</a>
       <a data-view="usecases" href="#usecases">Use cases</a>
       <a data-view="services" href="#services">Services</a>
-      <a data-view="about" href="#about">About</a>
-      <a class="cta" href="#request">Get in touch</a>
+      <a data-view="about" href="#about">Mission</a>
+      <a class="cta" href="#request">Request a demo</a>
     </div>
   </div>
 </nav>
@@ -651,77 +696,119 @@
   <div class="lmb dark lm-hero">
     <div class="wrap lm-hero-grid">
       <div>
-        <div class="lm-eyebrow">Trellis Intelligence</div>
-        <h1>Connected data.<br>Deeper insights.<br><em>Better decisions.</em></h1>
-        <p>Transform fragmented information into actionable intelligence with AI-powered analytics, connected knowledge, and decision-support tools — with the evidence behind every claim.</p>
-        <div class="lm-ctas"><a class="lm-btn" href="#solution">Explore the platform</a><a class="lm-btn ghost" href="#request">Request a demo</a></div>
+        <div class="lm-eyebrow">Adaptive AI intelligence platform</div>
+        <h1>Connected intelligence.<br><em>Confident decisions.</em></h1>
+        <p>Transform fragmented data into connected knowledge, actionable insights and trustworthy decisions — with an AI platform that adapts to your business.</p>
+        <div class="lm-ctas"><a class="lm-btn" href="#solution">Explore the platform</a><a class="lm-btn ghost" href="#usecases">See it in action</a></div>
+        <p class="lm-tagline">One platform. Across industries. Built for trust.</p>
       </div>
-      <figure class="lm-shot">
-        <img src="assets/svc_mission.jpg" alt="The Trellis console running a live mission" loading="eager">
-      </figure>
-    </div>
-    <div class="lm-strip">
-      <div class="wrap lm-strip-grid three">
-        <a href="#solution"><span>Connect</span><small>Unify fragmented data</small></a>
-        <a href="#solution"><span>Understand</span><small>Discover meaningful insights</small></a>
-        <a href="#services"><span>Act</span><small>Make informed decisions</small></a>
-      </div>
+      <div class="lm-vizwrap"><svg class="lm-viz" viewBox="0 0 560 360" role="img" aria-label="Sources connected through Trellis into insights, decisions and evidence">
+          <defs><linearGradient id="g1" x1="0" x2="1"><stop offset="0" stop-color="#38BDF8" stop-opacity=".15"/><stop offset="1" stop-color="#38BDF8" stop-opacity=".9"/></linearGradient></defs>
+          <g class="src" fill="#0F172A" stroke="rgba(241,245,249,.25)">
+            <rect x="20" y="22" width="150" height="40" rx="6"/><rect x="20" y="82" width="150" height="40" rx="6"/><rect x="20" y="142" width="150" height="40" rx="6"/><rect x="20" y="202" width="150" height="40" rx="6"/><rect x="20" y="262" width="150" height="40" rx="6"/>
+          </g>
+          <g font-family="Inter, system-ui, sans-serif" font-size="13" fill="#E2E8F0">
+            <text x="36" y="47">Databases</text><text x="36" y="107">Documents</text><text x="36" y="167">Time series</text><text x="36" y="227">Sensors &amp; imagery</text><text x="36" y="287">APIs &amp; feeds</text>
+          </g>
+          <g class="wires" fill="none" stroke="url(#g1)" stroke-width="1.6">
+            <path d="M170 42 C 230 42, 230 160, 280 160"/><path d="M170 102 C 230 102, 230 160, 280 160"/><path d="M170 162 L 280 160"/><path d="M170 222 C 230 222, 230 160, 280 160"/><path d="M170 282 C 230 282, 230 160, 280 160"/>
+          </g>
+          <g class="core"><circle cx="300" cy="160" r="44" fill="#141B33" stroke="#38BDF8" stroke-width="2"/><circle class="pulse" cx="300" cy="160" r="44" fill="none" stroke="#38BDF8" stroke-width="1.5"/>
+            <text x="300" y="156" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="700" fill="#F8FAFC">TRELLIS</text><text x="300" y="172" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="9.5" letter-spacing="1" fill="#9AA8BF">CONNECT · REASON · ACT</text></g>
+          <g class="wires out" fill="none" stroke="#F5C451" stroke-width="1.6" stroke-opacity=".8">
+            <path d="M344 150 C 380 110, 380 72, 410 72"/><path d="M344 160 L 410 160"/><path d="M344 170 C 380 210, 380 248, 410 248"/>
+          </g>
+          <g fill="#0F172A" stroke="rgba(245,196,81,.55)"><rect x="410" y="52" width="130" height="40" rx="6"/><rect x="410" y="140" width="130" height="40" rx="6"/><rect x="410" y="228" width="130" height="40" rx="6"/></g>
+          <g font-family="Inter, system-ui, sans-serif" font-size="13" fill="#F8FAFC" font-weight="600"><text x="426" y="77">Insights</text><text x="426" y="165">Decisions</text><text x="426" y="253">Evidence trail</text></g>
+          <text x="20" y="340" font-family="Roboto Mono, monospace" font-size="10.5" letter-spacing="1.5" fill="#64748B">FRAGMENTED SOURCES → CONNECTED KNOWLEDGE → TRUSTWORTHY DECISIONS</text>
+        </svg></div>
     </div>
   </div>
 
   <div class="lmb light">
     <div class="wrap">
       <div class="lm-eyebrow dark">What we do</div>
-      <h2 class="lm-h2">Our capabilities</h2>
-      <p class="lm-sub">One framework, configured per mission. The same four capabilities serve aviation, supply chains, patents, weather and health today.</p>
-      <div class="lm-caps">
-        <a class="lm-cap" href="#solution"><span class="n">01</span><h3>Connect what was never designed to connect</h3><p>Records, documents, time series, voice, imagery and sensors, brought into one picture so the relationships across sources become answerable. That connective layer is the intelligence.</p><span class="more">Learn more →</span></a>
-        <a class="lm-cap" href="#solution"><span class="n">02</span><h3>Reason and decide, in plain language</h3><p>Ask a question and get an answer assembled from evidence, not recalled from a model. Where a decision is called for, the recommendation arrives with the reasoning behind it.</p><span class="more">Learn more →</span></a>
-        <a class="lm-cap" href="#solution"><span class="n">03</span><h3>Explain and verify, by design</h3><p>Source, timestamp and confidence travel with every fact and every answer. A reviewer, or a regulator, can follow how an answer was reached instead of taking anyone's word for it.</p><span class="more">Learn more →</span></a>
-        <a class="lm-cap" href="#services"><span class="n">04</span><h3>Deploy around one mission, in your environment</h3><p>Describe the mission, point it at your data. A fixed-fee pilot in weeks, then production on your infrastructure or managed for you. Your data never leaves your boundary.</p><span class="more">Learn more →</span></a>
+      <h2 class="lm-h2">Make your data work together.</h2>
+      <p class="lm-sub">From information to intelligence, without rebuilding your systems.</p>
+      <div class="lm-three">
+        <div><span class="n">01</span><h3>Connect</h3><p>Bring disconnected data, documents and systems into a unified knowledge environment.</p></div>
+        <div><span class="n">02</span><h3>Reason</h3><p>Discover relationships, investigate complex questions and evaluate possibilities through AI and analytics.</p></div>
+        <div><span class="n">03</span><h3>Act with confidence</h3><p>Turn insights into informed decisions supported by traceable evidence and transparent reasoning.</p></div>
       </div>
+      <a class="lm-link" href="#solution">Discover our solution →</a>
     </div>
   </div>
 
   <div class="lmb dark">
     <div class="wrap">
-      <div class="lm-eyebrow">Where it runs today</div>
-      <div class="lm-tiles">
-        <div>Aviation &amp; aerospace</div><div>Supply-chain intelligence</div><div>Intellectual property</div><div>Weather intelligence</div><div>Healthcare</div><div>Federal program management</div>
+      <div class="lm-eyebrow">Why Trellis</div>
+      <h2 class="lm-h2 light">Beyond answers. Intelligence you can rely on.</h2>
+      <div class="lm-why">
+        <div><h3>Built around your questions</h3><p>Start with what you need to know, not just the data you already have.</p></div>
+        <div><h3>Know what is missing</h3><p>Understand whether your information is sufficient to support a decision — before you rely on it.</p></div>
+        <div><h3>Evidence you can verify</h3><p>Trace findings to their supporting sources and understand their limitations.</p></div>
+        <div><h3>Designed to grow with you</h3><p>Extend intelligence to new questions, data sources and business domains.</p></div>
       </div>
-      <p class="lm-tilenote">Six missions on one codebase, on real data. Cybersecurity, defense multi-domain operations, space and energy are ready to stand up next.</p>
+      <a class="lm-link light" href="#benefits">Explore the benefits →</a>
     </div>
   </div>
 
-  <div class="lmb light video">
-    <div class="wrap lm-video-grid">
-      <div>
-        <div class="lm-eyebrow dark">See it work</div>
-        <h2 class="lm-h2">One mission, end to end.</h2>
-        <p class="lm-sub">What Trellis is, how it works, and then one example — the US bicycle supply chain — recorded on the live system and narrated. Two and a half minutes.</p>
-        <a class="lm-link" href="#usecases">Watch with chapters →</a>
+  <div class="lmb light">
+    <div class="wrap">
+      <div class="lm-eyebrow dark">Industry applications</div>
+      <h2 class="lm-h2">One platform. Many industries.</h2>
+      <p class="lm-sub">Different challenges, powered by the same intelligence framework.</p>
+      <div class="lm-ind">
+        <div><h3>Aviation &amp; aerospace</h3><p>Safety, risk and operational intelligence</p></div>
+        <div><h3>Supply chain &amp; trade</h3><p>Dependencies, sourcing and disruptions</p></div>
+        <div><h3>Research &amp; intellectual property</h3><p>Technology and innovation discovery</p></div>
+        <div><h3>Weather &amp; environment</h3><p>Forecasting and environmental insights</p></div>
+        <div><h3>Healthcare</h3><p>Connected information and evidence</p></div>
+        <div><h3>Government</h3><p>Program and policy intelligence</p></div>
       </div>
-      <figure class="uc-video home">
-        <video controls playsinline preload="metadata" poster="assets/bikes_poster.jpg">
-          <source src="assets/bikes_walkthrough.mp4" type="video/mp4">
-          <track kind="captions" srclang="en" label="English" src="assets/bikes_walkthrough.vtt" default>
-        </video>
-      </figure>
+      <p class="lm-sub" style="margin:28px 0 14px"><b>Trellis adapts to your industry, your information and your questions.</b></p>
+      <a class="lm-link" href="#usecases">Explore use cases →</a>
     </div>
   </div>
 
-  <div class="lmb dark story">
-    <div class="wrap lm-story">
-      <h2 class="lm-h2 light">An answer you cannot trace is an answer you cannot trust.</h2>
-      <p>Trellis exists to close one gap: the people making consequential decisions usually have the data they need, but it is fragmented across systems, formats and sources. We connect those pieces into a reasoning layer that explains itself — built by practitioners who have developed, evaluated and assured AI for safety-critical and regulated work.</p>
-      <a class="lm-link light" href="#about">Our story →</a>
+  <div class="lmb dark demo">
+    <div class="wrap">
+      <div class="lm-eyebrow">From concept to real intelligence</div>
+      <h2 class="lm-h2 light">See Trellis in action.</h2>
+      <div class="lm-demo">
+        <figure class="uc-video home">
+          <video controls playsinline preload="metadata" poster="assets/bikes_poster.jpg">
+            <source src="assets/bikes_walkthrough.mp4" type="video/mp4">
+            <track kind="captions" srclang="en" label="English" src="assets/bikes_walkthrough.vtt" default>
+          </video>
+          <figcaption>Watch the demonstration · 2:30 · recorded on the live system</figcaption>
+        </figure>
+        <div class="lm-demo-side">
+          <div class="lm-demo-k">Featured application</div>
+          <h3>Supply chain intelligence</h3>
+          <p>Discover how Trellis connects trade information, regulatory actions and product relationships to investigate sourcing risks and business exposure.</p>
+          <dl class="lm-demo-stats"><div><dt>20</dt><dd>questions</dd></div><div><dt>12</dt><dd>proposed sources</dd></div><div><dt>16</dt><dd>tier-one parts ranked</dd></div></dl>
+          <div class="lm-ask"><span>Ask Trellis</span>“Which bicycle components have the greatest sourcing concentration?”</div>
+          <div class="lm-ctas"><a class="lm-btn" href="https://app.trellis-intelligence.com" target="_blank" rel="noopener">Explore live application</a><a class="lm-link light" href="#usecases">View other use cases →</a></div>
+        </div>
+      </div>
+      <figure class="lm-shot evidence"><img src="assets/svc_mission.jpg" alt="The Trellis console running the supply-chain application" loading="lazy"><figcaption>The application itself — not a concept.</figcaption></figure>
     </div>
   </div>
 
-  <div class="lmb cta">
-    <div class="wrap lm-cta">
-      <h2 class="lm-h2">Start with one question.</h2>
-      <a class="lm-btn" href="#request">Let's discuss</a>
+  <div class="lmb light principle">
+    <div class="wrap lm-principle">
+      <h2 class="lm-h2">An answer you cannot trace is an answer you cannot trust.</h2>
+      <p>Built on evidence. Designed for transparency. Focused on human decisions.</p>
+      <a class="lm-link" href="#about">Our mission →</a>
+    </div>
+  </div>
+
+  <div class="lmb dark cta">
+    <div class="wrap lm-cta2">
+      <h2 class="lm-h2 light">What could your data tell you?</h2>
+      <p>Bring us a business challenge, a complex question or an unexplored opportunity. Discover what connected intelligence can do for your organization.</p>
+      <div class="lm-ctas"><a class="lm-btn" href="#request">Request a demo</a><a class="lm-btn ghost" href="#services">Explore our services</a></div>
     </div>
   </div>
 
@@ -975,6 +1062,33 @@
 
 
 <!-- ============ ABOUT ============ -->
+<div class="view" id="view-benefits" style="display:none">
+<section class="alt" id="why">
+  <div class="wrap">
+    <div class="sec-eyebrow">Benefits</div>
+    <h2>Connected. Explainable. Deployable. Controlled.
+      <span class="sub">What Trellis adds to the systems you already run — and why it fits alongside them rather than instead of them.</span></h2>
+    <div class="val-grid">
+      <div class="val-card" style="border-left-color:var(--accent)"><div class="h" style="color:var(--accent)">◍ Connected</div><p>Structured and unstructured information becomes <b>one reasoning context</b> — records, documents, time series, voice, imagery and sensors read together rather than one system at a time.</p></div>
+      <div class="val-card" style="border-left-color:var(--accent-3)"><div class="h" style="color:var(--accent-3)">◎ Explainable</div><p>Every conclusion stays attached to its <b>source, timestamp, context and uncertainty</b> — an answer a reviewer can follow back to the record it came from.</p></div>
+      <div class="val-card" style="border-left-color:var(--accent-2)"><div class="h" style="color:var(--accent-2)">⚡ Deployable</div><p>Configure Trellis around a mission <b>instead of assembling a collection of AI tools</b> — and serve the next mission without starting the build again.</p></div>
+      <div class="val-card" style="border-left-color:var(--good)"><div class="h" style="color:var(--good)">🛡 Controlled</div><p>Runs <b>inside your environment</b>, with control over data, models, infrastructure and access — nothing tied to infrastructure of ours.</p></div>
+    </div>
+
+    <h2 style="margin-top:50px">It works with what you already own
+      <span class="sub">Trellis doesn't replace your data platform. It makes the information already inside it usable for reasoning and decisions.</span></h2>
+    <div class="layer-grid">
+      <div class="layer-row"><div class="lr-k">Data warehouses</div><div class="lr-v">store and query</div></div>
+      <div class="layer-row"><div class="lr-k">Lakehouses</div><div class="lr-v">manage and analyze</div></div>
+      <div class="layer-row"><div class="lr-k">Graph databases</div><div class="lr-v">connect relationships</div></div>
+      <div class="layer-row"><div class="lr-k">AI platforms</div><div class="lr-v">provide models and tooling</div></div>
+      <div class="layer-row trellis"><div class="lr-k">Trellis</div><div class="lr-v">connects these around a mission and produces evidence-backed answers</div></div>
+    </div>
+    <p class="intro" style="margin-top:30px">Most teams we talk to have already invested in several of the layers above. Trellis sits on top of that investment and turns it into answers people can act on — it does not ask anyone to replace it.</p>
+  </div>
+</section>
+</div><!-- /view-benefits -->
+
 <div class="view" id="view-about" style="display:none">
 <section>
   <div class="wrap">
@@ -1027,12 +1141,12 @@
   <div class="wrap lm-footer-grid">
     <div class="lm-footer-brand">
       <a class="brand" href="#home"><span class="dot"></span>Trellis<small>Intelligence LLC</small></a>
-      <p>The reasoning layer between your data and your decisions.</p>
+      <p>Connected intelligence. Confident decisions.</p>
       <p><a href="#request" class="fmail" id="fMail" title="Click to copy">aimanian@trellis-intelligence.com</a></p>
     </div>
-    <div><h4>Capabilities</h4><a href="#solution">Connect</a><a href="#solution">Reason &amp; decide</a><a href="#solution">Explain &amp; verify</a><a href="#services">Deploy</a></div>
+    <div><h4>Platform</h4><a href="#solution">Solution</a><a href="#benefits">Benefits</a><a href="#usecases">Use cases</a><a href="https://app.trellis-intelligence.com" target="_blank" rel="noopener">Live application</a></div>
     <div><h4>How we deliver</h4><a href="#services">Mission pilot</a><a href="#services">Enterprise deployment</a><a href="#services">Specialized advisory</a><a href="#usecases">Use cases</a></div>
-    <div><h4>Company</h4><a href="#about">About</a><a href="#request">Contact</a><a href="https://www.linkedin.com/in/anahita-imanian-a8072063/" target="_blank" rel="noopener">LinkedIn</a><a href="https://app.trellis-intelligence.com" target="_blank" rel="noopener">Live console</a></div>
+    <div><h4>Company</h4><a href="#about">Mission</a><a href="#request">Request a demo</a><a href="https://www.linkedin.com/in/anahita-imanian-a8072063/" target="_blank" rel="noopener">LinkedIn</a></div>
   </div>
   <div class="wrap lm-footer-legal"><p>© 2026 Trellis Intelligence LLC · All rights reserved.</p></div>
 </footer>
@@ -1403,7 +1517,7 @@
   }
 
   // ---- multi-page view routing ----
-  var VIEWS = ['home','solution','usecases','services','about','demo','request'];
+  var VIEWS = ['home','solution','usecases','services','benefits','about','demo','request'];
   function showView(name) {
     VIEWS.forEach(function(v){
       var el = document.getElementById('view-'+v);
@@ -1440,8 +1554,7 @@
       }, 60);
       return;
     }
-    if (h === 'solution' || h === 'services' || h === 'about') { showView(h); return; }
-    if (h === 'benefits') { showView('solution'); return; }
+    if (h === 'solution' || h === 'services' || h === 'benefits' || h === 'about') { showView(h); return; }
     showView('home');
   }
 
