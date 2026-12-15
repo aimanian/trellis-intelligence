@@ -565,7 +565,7 @@
   .lm-eyebrow.dark { color: var(--accent); }
   .lm-hero { padding: 76px 0 0; }
   .lm-hero-grid { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); gap: 56px; align-items: center; padding-bottom: 72px; }
-  .lm-hero h1 { font-size: 66px; line-height: 0.98; letter-spacing: -0.025em; text-transform: uppercase; font-weight: 800; margin: 0 0 24px; color: #F8FAFC; }
+  .lm-hero h1 { font-size: 50px; line-height: 0.98; letter-spacing: -0.025em; text-transform: uppercase; font-weight: 800; margin: 0 0 24px; color: #F8FAFC; }
   .lm-hero h1 em { font-style: normal; color: var(--sky); }
   .lm-hero p { font-size: 17px; line-height: 1.65; color: #CBD5E1; max-width: 56ch; margin: 0; }
   .lm-ctas { display: flex; gap: 14px; margin-top: 30px; flex-wrap: wrap; }
@@ -577,6 +577,9 @@
   .lm-shot { margin: 0; } .lm-shot img { display: block; width: 100%; height: auto; border-radius: 6px; box-shadow: 0 30px 60px rgba(0,0,0,0.45); opacity: .96; }
   .lm-strip { border-top: 1px solid var(--gold); background: rgba(0,0,0,0.25); }
   .lm-strip-grid { display: grid; grid-template-columns: repeat(4, 1fr); }
+  .lm-strip-grid.three { grid-template-columns: repeat(3, 1fr); }
+  .lm-strip-grid.three span { font-size: 17px; }
+  .lm-strip-grid.three small { color: #CBD5E1; font-weight: 500; font-size: 13.5px; }
   .lm-strip-grid a { display: block; padding: 20px 22px 18px 0; text-decoration: none; color: #F1F5F9; border-right: 1px solid rgba(241,245,249,0.12); }
   .lm-strip-grid a + a { padding-left: 22px; } .lm-strip-grid a:last-child { border-right: none; }
   .lm-strip-grid span { display: block; font-weight: 700; font-size: 15px; margin-bottom: 6px; }
@@ -618,7 +621,7 @@
   @media (max-width: 900px) {
     .lm-hero h1 { font-size: 44px; }
     .lm-hero-grid, .lm-video-grid { grid-template-columns: 1fr; gap: 32px; }
-    .lm-strip-grid { grid-template-columns: 1fr 1fr; } .lm-strip-grid a { border-right: none; padding-left: 0 !important; border-bottom: 1px solid rgba(241,245,249,0.12); }
+    .lm-strip-grid, .lm-strip-grid.three { grid-template-columns: 1fr 1fr; } .lm-strip-grid a { border-right: none; padding-left: 0 !important; border-bottom: 1px solid rgba(241,245,249,0.12); }
     .lm-caps { grid-template-columns: 1fr; } .lm-cap { border-right: none !important; padding-left: 0 !important; } .lm-cap:nth-last-child(2) { border-bottom: 1px solid var(--border); }
     .lm-tiles { grid-template-columns: repeat(2, 1fr); }
     .lm-footer-grid { grid-template-columns: 1fr 1fr; }
@@ -648,21 +651,20 @@
   <div class="lmb dark lm-hero">
     <div class="wrap lm-hero-grid">
       <div>
-        <div class="lm-eyebrow">The reasoning layer</div>
-        <h1>Make the call,<br>with <em>evidence.</em></h1>
-        <p>Trellis sits between your data and your decisions. It connects sources that were never designed to work together, reasons across them, and answers in plain language — with the evidence behind every claim. Built for the people whose answers have to survive review.</p>
-        <div class="lm-ctas"><a class="lm-btn" href="#solution">Our capabilities</a><a class="lm-btn ghost" href="#request">Get in touch</a></div>
+        <div class="lm-eyebrow">Trellis Intelligence</div>
+        <h1>Connected data.<br>Deeper insights.<br><em>Better decisions.</em></h1>
+        <p>Transform fragmented information into actionable intelligence with AI-powered analytics, connected knowledge, and decision-support tools — with the evidence behind every claim.</p>
+        <div class="lm-ctas"><a class="lm-btn" href="#solution">Explore the platform</a><a class="lm-btn ghost" href="#request">Request a demo</a></div>
       </div>
       <figure class="lm-shot">
         <img src="assets/svc_mission.jpg" alt="The Trellis console running a live mission" loading="eager">
       </figure>
     </div>
     <div class="lm-strip">
-      <div class="wrap lm-strip-grid">
-        <a href="#solution"><span>Connect</span><small>Explore →</small></a>
-        <a href="#solution"><span>Reason &amp; decide</span><small>Explore →</small></a>
-        <a href="#solution"><span>Explain &amp; verify</span><small>Explore →</small></a>
-        <a href="#services"><span>Deploy in your environment</span><small>Explore →</small></a>
+      <div class="wrap lm-strip-grid three">
+        <a href="#solution"><span>Connect</span><small>Unify fragmented data</small></a>
+        <a href="#solution"><span>Understand</span><small>Discover meaningful insights</small></a>
+        <a href="#services"><span>Act</span><small>Make informed decisions</small></a>
       </div>
     </div>
   </div>
