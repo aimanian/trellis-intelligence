@@ -710,6 +710,8 @@
   .sol-conf { border-color: rgba(245,196,81,0.6); } .sol-conf .al-k { color: var(--gold); }
   .sol-plus, .sol-eq { display: flex; align-items: center; justify-content: center; font-size: 30px; color: var(--slate); font-weight: 300; }
   .sol-domains .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+  .sol-domains.plain { background: none; border: none; padding: 0; margin-top: 28px; }
+  .sol-domains.plain .chips span { font-size: 14px; padding: 9px 16px; }
   .sol-domains .chips span { font-size: 13px; font-weight: 600; color: #F8FAFC; background: rgba(255,255,255,0.08); border-radius: 999px; padding: 6px 12px; }
   .sol-domains .chips span:last-child { border: 1px dashed var(--gold); background: transparent; color: var(--gold); }
   .lm-btn.solid { background: var(--accent); color: #fff; } .lm-btn.solid:hover { background: #0b1bd6; }
@@ -860,47 +862,6 @@
     </div>
   </div>
 
-  <div class="lmb dark">
-    <div class="wrap">
-      <div class="lm-eyebrow">Platform architecture</div>
-      <h2 class="lm-h2 light">The Trellis intelligence architecture.</h2>
-      <p class="lm-sub light">How data, knowledge, AI and analytics work together — a configurable intelligence environment, not a language model wired to a database.</p>
-      <div class="arch">
-        <aside class="arch-rail left"><span>Configuration</span><small>questions · domain vocabulary · expert sign-off · data plan</small></aside>
-        <div class="arch-stack">
-          <div class="arch-layer"><div class="al-k">Sources</div><ul><li>Databases</li><li>Documents</li><li>APIs &amp; feeds</li><li>Time series</li><li>Sensors &amp; imagery</li></ul></div>
-          <div class="arch-arrow">↓ discovered, checked for coverage and schema, recorded</div>
-          <div class="arch-layer"><div class="al-k">Connected data &amp; knowledge</div><ul><li>Domain knowledge model</li><li>Entity resolution</li><li>Relationships &amp; derivations</li><li>Lineage on every record</li></ul></div>
-          <div class="arch-arrow">↓ queried as tables, graph and semantic search</div>
-          <div class="arch-layer core"><div class="al-k">Intelligence engine</div><ul><li>AI agents (plan · review · advise · explain)</li><li>Knowledge retrieval</li><li>Analytical models &amp; checks</li><li>Orchestration per question</li></ul></div>
-          <div class="arch-arrow">↓ answers assembled from evidence</div>
-          <div class="arch-layer"><div class="al-k">Actionable intelligence</div><ul><li>Ask</li><li>Investigate</li><li>Monitor</li><li>Explain</li><li>Recommend</li></ul></div>
-        </div>
-        <aside class="arch-rail right"><span>Evidence &amp; explainability</span><small>source · time · method · limitations, carried through every layer</small></aside>
-      </div>
-      <p class="arch-note">Generalized view of the implemented platform; component names are descriptive, not product modules.</p>
-    </div>
-  </div>
-
-  <div class="lmb light">
-    <div class="wrap sol-ready">
-      <div>
-        <div class="lm-eyebrow dark">Beyond conventional AI</div>
-        <h2 class="lm-h2">Know what your data can answer — and what it cannot.</h2>
-        <p class="lm-sub">Trellis evaluates the available information against your questions and identifies the gaps before analytical results are used to support a decision. Most AI tools answer; Trellis also tells you whether the answer can be trusted yet.</p>
-        <ul class="sol-ready-list">
-          <li><b>Ready</b> — the data has arrived, is current and passed its checks.</li>
-          <li><b>Partial</b> — something is missing, stale or unverified, and it says what.</li>
-          <li><b>Blocked or unserved</b> — no usable source yet, with the action that would change it.</li>
-        </ul>
-      </div>
-      <figure class="svc-shot">
-        <img src="assets/svc_readiness.jpg" alt="Question readiness assessment: question groups graded ready, partial, blocked or unserved against the data that has arrived" loading="lazy">
-        <figcaption><b>Question readiness, in the product.</b> Each question group graded on the data that actually arrived, with what it still needs.</figcaption>
-      </figure>
-    </div>
-  </div>
-
   <div class="lmb light compare">
     <div class="wrap">
       <div class="lm-eyebrow dark">How it compares</div>
@@ -927,14 +888,8 @@
     <div class="wrap">
       <div class="lm-eyebrow">Scalable architecture</div>
       <h2 class="lm-h2 light">Built once. Adapted across industries.</h2>
-      <p class="lm-sub light">New industries. New questions. New information sources. The same underlying intelligence architecture, configured to meet evolving needs.</p>
-      <div class="sol-scale">
-        <div class="sol-core"><div class="al-k">Reusable core</div><ul><li>Data connectors &amp; checks</li><li>Knowledge model &amp; lineage</li><li>Agents &amp; analytical models</li><li>Evidence &amp; explanation</li></ul></div>
-        <div class="sol-plus">+</div>
-        <div class="sol-conf"><div class="al-k">Configured per domain</div><ul><li>The questions that matter</li><li>The sources and their vocabulary</li><li>The entity and relationship types</li><li>The checks and thresholds</li></ul></div>
-        <div class="sol-eq">=</div>
-        <div class="sol-domains"><div class="al-k">Intelligence for</div><div class="chips"><span>Your industry</span><span>Your business objectives</span><span>Your data environment</span><span>Your next question</span></div></div>
-      </div>
+      <p class="lm-sub light">New industries. New questions. New information sources. One platform, configured to each — never rebuilt.</p>
+      <div class="sol-domains plain"><div class="chips"><span>Your industry</span><span>Your business objectives</span><span>Your data environment</span><span>Your next question</span></div></div>
     </div>
   </div>
 
