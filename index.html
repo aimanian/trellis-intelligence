@@ -729,7 +729,6 @@
     <div class="navlinks">
       <a data-view="home" href="#home">Home</a>
       <a data-view="solution" href="#solution">Solution</a>
-      <a data-view="benefits" href="#benefits">Benefits</a>
       <a data-view="usecases" href="#usecases">Use cases</a>
       <a data-view="services" href="#services">Services</a>
       <a data-view="about" href="#about">Mission</a>
@@ -797,7 +796,7 @@
         <div><h3>Evidence you can verify</h3><p>Trace findings to their supporting sources and understand their limitations.</p></div>
         <div><h3>Designed to grow with you</h3><p>Extend intelligence to new questions, data sources and business domains.</p></div>
       </div>
-      <a class="lm-link light" href="#benefits">Explore the benefits →</a>
+      <a class="lm-link light" href="#solution">See how it works →</a>
     </div>
   </div>
 
@@ -1117,32 +1116,7 @@
 
 
 <!-- ============ ABOUT ============ -->
-<div class="view" id="view-benefits" style="display:none">
-<section class="alt" id="why">
-  <div class="wrap">
-    <div class="sec-eyebrow">Benefits</div>
-    <h2>Connected. Explainable. Deployable. Controlled.
-      <span class="sub">What Trellis adds to the systems you already run — and why it fits alongside them rather than instead of them.</span></h2>
-    <div class="val-grid">
-      <div class="val-card" style="border-left-color:var(--accent)"><div class="h" style="color:var(--accent)">◍ Connected</div><p>Structured and unstructured information becomes <b>one reasoning context</b> — records, documents, time series, voice, imagery and sensors read together rather than one system at a time.</p></div>
-      <div class="val-card" style="border-left-color:var(--accent-3)"><div class="h" style="color:var(--accent-3)">◎ Explainable</div><p>Every conclusion stays attached to its <b>source, timestamp, context and uncertainty</b> — an answer a reviewer can follow back to the record it came from.</p></div>
-      <div class="val-card" style="border-left-color:var(--accent-2)"><div class="h" style="color:var(--accent-2)">⚡ Deployable</div><p>Configure Trellis around a mission <b>instead of assembling a collection of AI tools</b> — and serve the next mission without starting the build again.</p></div>
-      <div class="val-card" style="border-left-color:var(--good)"><div class="h" style="color:var(--good)">🛡 Controlled</div><p>Runs <b>inside your environment</b>, with control over data, models, infrastructure and access — nothing tied to infrastructure of ours.</p></div>
-    </div>
 
-    <h2 style="margin-top:50px">It works with what you already own
-      <span class="sub">Trellis doesn't replace your data platform. It makes the information already inside it usable for reasoning and decisions.</span></h2>
-    <div class="layer-grid">
-      <div class="layer-row"><div class="lr-k">Data warehouses</div><div class="lr-v">store and query</div></div>
-      <div class="layer-row"><div class="lr-k">Lakehouses</div><div class="lr-v">manage and analyze</div></div>
-      <div class="layer-row"><div class="lr-k">Graph databases</div><div class="lr-v">connect relationships</div></div>
-      <div class="layer-row"><div class="lr-k">AI platforms</div><div class="lr-v">provide models and tooling</div></div>
-      <div class="layer-row trellis"><div class="lr-k">Trellis</div><div class="lr-v">connects these around a mission and produces evidence-backed answers</div></div>
-    </div>
-    <p class="intro" style="margin-top:30px">Most teams we talk to have already invested in several of the layers above. Trellis sits on top of that investment and turns it into answers people can act on — it does not ask anyone to replace it.</p>
-  </div>
-</section>
-</div><!-- /view-benefits -->
 
 <div class="view" id="view-about" style="display:none">
 <section>
@@ -1199,7 +1173,7 @@
       <p>Connected intelligence. Confident decisions.</p>
       <p><a href="#request" class="fmail" id="fMail" title="Click to copy">aimanian@trellis-intelligence.com</a></p>
     </div>
-    <div><h4>Platform</h4><a href="#solution">Solution</a><a href="#benefits">Benefits</a><a href="#usecases">Use cases</a><a href="https://app.trellis-intelligence.com" target="_blank" rel="noopener">Live application</a></div>
+    <div><h4>Platform</h4><a href="#solution">Solution</a><a href="#usecases">Use cases</a><a href="https://app.trellis-intelligence.com" target="_blank" rel="noopener">Live application</a></div>
     <div><h4>How we deliver</h4><a href="#services">Mission pilot</a><a href="#services">Enterprise deployment</a><a href="#services">Specialized advisory</a><a href="#usecases">Use cases</a></div>
     <div><h4>Company</h4><a href="#about">Mission</a><a href="#request">Request a demo</a><a href="https://www.linkedin.com/in/anahita-imanian-a8072063/" target="_blank" rel="noopener">LinkedIn</a></div>
   </div>
@@ -1572,7 +1546,7 @@
   }
 
   // ---- multi-page view routing ----
-  var VIEWS = ['home','solution','usecases','services','benefits','about','demo','request'];
+  var VIEWS = ['home','solution','usecases','services','about','demo','request'];
   function showView(name) {
     VIEWS.forEach(function(v){
       var el = document.getElementById('view-'+v);
@@ -1609,7 +1583,8 @@
       }, 60);
       return;
     }
-    if (h === 'solution' || h === 'services' || h === 'benefits' || h === 'about') { showView(h); return; }
+    if (h === 'solution' || h === 'services' || h === 'about') { showView(h); return; }
+    if (h === 'benefits') { showView('solution'); return; }
     showView('home');
   }
 
