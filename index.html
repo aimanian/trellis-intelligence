@@ -720,6 +720,17 @@
     .sol-scale { grid-template-columns: 1fr; } .sol-plus, .sol-eq { padding: 4px 0; }
     .lm-hero.sol h1 { font-size: 40px; }
   }
+
+  .cmp-wrap { overflow-x: auto; margin-top: 8px; }
+  .cmp { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.45; min-width: 820px; border-top: 1px solid var(--text); border-bottom: 1px solid var(--text); }
+  .cmp th, .cmp td { text-align: left; vertical-align: top; padding: 14px 16px 14px 0; border-bottom: 1px solid var(--border); }
+  .cmp thead th { font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--text-mute); padding-top: 14px; padding-bottom: 12px; border-bottom: 1px solid var(--text); }
+  .cmp thead th.us { color: var(--accent); }
+  .cmp tbody th { font-weight: 600; color: var(--text); width: 26%; }
+  .cmp td { color: var(--text-mute); width: 15%; }
+  .cmp td.us { color: var(--text); font-weight: 500; width: 29%; background: linear-gradient(90deg, rgba(0,15,175,0.05), transparent); padding-left: 14px; border-left: 2px solid var(--accent); }
+  .cmp tbody tr:last-child th, .cmp tbody tr:last-child td { border-bottom: none; }
+  .cmp-note { margin: 14px 0 0; font-size: 12.5px; color: var(--text-mute); font-style: italic; }
 </style>
 </head>
 <body>
@@ -890,6 +901,28 @@
     </div>
   </div>
 
+  <div class="lmb light compare">
+    <div class="wrap">
+      <div class="lm-eyebrow dark">How it compares</div>
+      <h2 class="lm-h2">More than an assistant. More than a dashboard.</h2>
+      <p class="lm-sub">Where a general-purpose AI assistant, a reporting dashboard or a one-off analytics project typically stops — and where Trellis is designed to go.</p>
+      <div class="cmp-wrap">
+        <table class="cmp">
+          <thead><tr><th scope="col"></th><th scope="col">General AI assistant</th><th scope="col">Dashboards &amp; reporting</th><th scope="col">Custom analytics project</th><th scope="col" class="us">Trellis</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Starts from the questions you need answered</th><td>Per prompt</td><td>Fixed set</td><td>Per project</td><td class="us">Configured once, extended as questions change</td></tr>
+            <tr><th scope="row">Tells you whether the data is sufficient</th><td>—</td><td>—</td><td>Manual review</td><td class="us">Readiness graded per question group</td></tr>
+            <tr><th scope="row">Connects relationships across sources</th><td>Documents retrieved as text</td><td>Pre-joined tables</td><td>Hand-built pipelines</td><td class="us">Domain knowledge model with resolved entities and relationships</td></tr>
+            <tr><th scope="row">Combines AI reasoning with analytical methods</th><td>Language model only</td><td>Aggregations</td><td>Scripted</td><td class="us">Agents, retrieval and analytical models orchestrated per question</td></tr>
+            <tr><th scope="row">Shows the evidence and its limits</th><td>Sometimes cites</td><td>Numbers without lineage</td><td>Varies</td><td class="us">Source, time, method and limitations carried with each result</td></tr>
+            <tr><th scope="row">Moves to the next domain</th><td>New prompts</td><td>New build</td><td>New project</td><td class="us">Same platform, new configuration</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="cmp-note">Characterizations describe typical implementations of each category, not any specific product.</p>
+    </div>
+  </div>
+
   <div class="lmb dark">
     <div class="wrap">
       <div class="lm-eyebrow">Scalable architecture</div>
@@ -900,7 +933,7 @@
         <div class="sol-plus">+</div>
         <div class="sol-conf"><div class="al-k">Configured per domain</div><ul><li>The questions that matter</li><li>The sources and their vocabulary</li><li>The entity and relationship types</li><li>The checks and thresholds</li></ul></div>
         <div class="sol-eq">=</div>
-        <div class="sol-domains"><div class="al-k">Intelligence for</div><div class="chips"><span>Aviation &amp; aerospace</span><span>Supply chain &amp; trade</span><span>Research &amp; IP</span><span>Weather &amp; environment</span><span>Healthcare</span><span>Government</span><span>Your domain</span></div></div>
+        <div class="sol-domains"><div class="al-k">Intelligence for</div><div class="chips"><span>Your industry</span><span>Your business objectives</span><span>Your data environment</span><span>Your next question</span></div></div>
       </div>
     </div>
   </div>
