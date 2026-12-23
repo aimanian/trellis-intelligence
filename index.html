@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Trellis Intelligence — AI-Powered Decision Intelligence</title>
+<title>Trellis Intelligence — AI Services and the Trellis Decision-Intelligence Platform</title>
 <meta name="description" content="Trellis Intelligence turns fragmented operational data — records, documents, voice, sensors — into one connected, explainable reasoning graph. Four live demos on real data: aviation, patents, weather, and health.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -733,6 +733,29 @@
   .cmp td.us { color: var(--text); font-weight: 500; width: 29%; background: linear-gradient(90deg, rgba(0,15,175,0.05), transparent); padding-left: 14px; border-left: 2px solid var(--accent); }
   .cmp tbody tr:last-child th, .cmp tbody tr:last-child td { border-bottom: none; }
   .cmp-note { margin: 14px 0 0; font-size: 12.5px; color: var(--text-mute); font-style: italic; }
+
+  /* ---- Home v4: services firm + product ---- */
+  .lm-caps.svc4 .lm-cap h3 { font-size: 21px; }
+  .lm-product { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); gap: 56px; align-items: center; }
+  .lm-product > div > p { font-size: 16px; line-height: 1.65; color: #CBD5E1; margin: 0 0 8px; max-width: 58ch; }
+  .lm-three.dark { border-top-color: rgba(241,245,249,0.3); gap: 24px; margin: 22px 0 26px; padding-top: 22px; }
+  .lm-three.dark .n { color: var(--sky); font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; }
+  .lm-three.dark p { color: var(--slate); font-size: 14px; margin-top: 8px; }
+  .lm-product .lm-ctas { margin-top: 0; align-items: center; }
+  .lm-shotcap { margin-top: 12px; font-size: 13px; color: var(--slate); line-height: 1.5; }
+  .lm-why.onlight div { border-top-color: var(--text); } .lm-why.onlight h3 { color: var(--text); } .lm-why.onlight p { color: var(--text-mute); }
+  .lmb.principle-dark { text-align: center; padding: 96px 0; } .lmb.principle-dark .lm-principle p { color: var(--slate); }
+  .lmb.cta { background: var(--bg); border-top: 1px solid var(--border); }
+  .lmb.cta .lm-h2 { color: var(--text); } .lmb.cta .lm-cta2 p { color: var(--text-mute); }
+  .lm-btn.ghostdark { background: transparent; color: var(--text); border: 1px solid var(--border); } .lm-btn.ghostdark:hover { border-color: var(--accent); color: var(--accent); background: transparent; }
+  .svcb.lines { padding-bottom: 72px; }
+  .svc-lines { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 56px; }
+  .svc-lines > div { padding: 26px 0; border-bottom: 1px solid var(--border); }
+  .svc-lines .n { font-family: 'Roboto Mono', monospace; font-size: 12px; font-weight: 700; color: var(--accent-2); }
+  .svc-lines h3 { margin: 10px 0 8px; font-size: 22px; letter-spacing: -0.01em; line-height: 1.2; }
+  .svc-lines p { margin: 0; font-size: 14.5px; line-height: 1.6; color: var(--text-mute); }
+  .svc-lines > div:nth-child(4) h3 { color: var(--accent); }
+  @media (max-width: 900px) { .lm-product { grid-template-columns: 1fr; gap: 28px; } .svc-lines { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
@@ -742,11 +765,11 @@
     <a class="brand" href="#home" data-view="home"><span class="dot"></span>Trellis<small>Intelligence LLC</small></a>
     <div class="navlinks">
       <a data-view="home" href="#home">Home</a>
-      <a data-view="solution" href="#solution">Solution</a>
-      <a data-view="usecases" href="#usecases">Use cases</a>
       <a data-view="services" href="#services">Services</a>
+      <a data-view="solution" href="#solution">Trellis platform</a>
+      <a data-view="usecases" href="#usecases">Use cases</a>
       <a data-view="about" href="#about">Mission</a>
-      <a class="cta" href="#request">Request a demo</a>
+      <a class="cta" href="#request">Talk to us</a>
     </div>
   </div>
 </nav>
@@ -757,11 +780,11 @@
   <div class="lmb dark lm-hero">
     <div class="wrap lm-hero-grid">
       <div>
-        <div class="lm-eyebrow">Adaptive AI intelligence platform</div>
-        <h1>Connected intelligence.<br><em>Confident decisions.</em></h1>
-        <p>Transform fragmented data into connected knowledge, actionable insights and trustworthy decisions — with an AI platform that adapts to your business.</p>
-        <div class="lm-ctas"><a class="lm-btn" href="#solution">Explore the platform</a><a class="lm-btn ghost" href="#usecases">See it in action</a></div>
-        <p class="lm-tagline">One platform. Across industries. Built for trust.</p>
+        <div class="lm-eyebrow">AI services · decision-intelligence platform</div>
+        <h1>AI your organization<br>can <em>act on.</em></h1>
+        <p>Trellis Intelligence designs, builds and assures AI and data solutions for decisions that have to hold up — and delivers them on Trellis, our own platform for turning fragmented information into connected knowledge, actionable insights and trustworthy decisions.</p>
+        <div class="lm-ctas"><a class="lm-btn" href="#services">Our services</a><a class="lm-btn ghost" href="#solution">Meet the Trellis platform</a></div>
+        <p class="lm-tagline">Services with a product behind them. A product with practitioners behind it.</p>
       </div>
       <div class="lm-vizwrap"><svg class="lm-viz" viewBox="0 0 560 360" role="img" aria-label="Sources connected through Trellis into insights, decisions and evidence">
           <defs><linearGradient id="g1" x1="0" x2="1"><stop offset="0" stop-color="#38BDF8" stop-opacity=".15"/><stop offset="1" stop-color="#38BDF8" stop-opacity=".9"/></linearGradient></defs>
@@ -789,44 +812,60 @@
   <div class="lmb light">
     <div class="wrap">
       <div class="lm-eyebrow dark">What we do</div>
-      <h2 class="lm-h2">Make your data work together.</h2>
-      <p class="lm-sub">From information to intelligence, without rebuilding your systems.</p>
-      <div class="lm-three">
-        <div><span class="n">01</span><h3>Connect</h3><p>Bring disconnected data, documents and systems into a unified knowledge environment.</p></div>
-        <div><span class="n">02</span><h3>Reason</h3><p>Discover relationships, investigate complex questions and evaluate possibilities through AI and analytics.</p></div>
-        <div><span class="n">03</span><h3>Act with confidence</h3><p>Turn insights into informed decisions supported by traceable evidence and transparent reasoning.</p></div>
+      <h2 class="lm-h2">AI services, end to end.</h2>
+      <p class="lm-sub">From the first question to a system in daily use — strategy, engineering, applications and assurance, delivered by people who have done it in safety-critical and regulated settings.</p>
+      <div class="lm-caps svc4">
+        <a class="lm-cap" href="#services"><span class="n">01</span><h3>AI strategy &amp; readiness</h3><p>Where AI can move a decision, which questions to start with, and whether your data can support them. A plan you can act on, not a slide deck.</p><span class="more">Learn more →</span></a>
+        <a class="lm-cap" href="#services"><span class="n">02</span><h3>Data &amp; knowledge engineering</h3><p>Connecting the systems, documents and feeds you already have into one knowledge environment, with the relationships and lineage that make it answerable.</p><span class="more">Learn more →</span></a>
+        <a class="lm-cap" href="#services"><span class="n">03</span><h3>Custom AI solutions &amp; agents</h3><p>Applications, agents and analytical models built for your questions and your workflows, integrated with what you run today and handed over to your team.</p><span class="more">Learn more →</span></a>
+        <a class="lm-cap" href="#services"><span class="n">04</span><h3>AI assurance, evaluation &amp; security</h3><p>Independent evaluation, explainability and risk frameworks, governance review and red teaming — for systems we built or anyone else did.</p><span class="more">Learn more →</span></a>
       </div>
-      <a class="lm-link" href="#solution">Discover our solution →</a>
     </div>
   </div>
 
-  <div class="lmb dark">
+  <div class="lmb dark product">
+    <div class="wrap lm-product">
+      <div>
+        <div class="lm-eyebrow">Our product</div>
+        <h2 class="lm-h2 light">Trellis. The platform behind the services.</h2>
+        <p>An adaptive decision-intelligence platform that connects your data, builds domain-specific knowledge, and orchestrates AI and analytics to deliver actionable intelligence with traceable evidence. Configured to your questions — not rebuilt for each one.</p>
+        <div class="lm-three dark">
+          <div><span class="n">Connect</span><p>Unify fragmented data, documents and systems.</p></div>
+          <div><span class="n">Reason</span><p>Investigate complex questions with AI and analytics.</p></div>
+          <div><span class="n">Act</span><p>Decide on evidence you can trace and verify.</p></div>
+        </div>
+        <div class="lm-ctas"><a class="lm-btn" href="#solution">Explore the platform</a><a class="lm-link light" href="#usecases">See it applied →</a></div>
+      </div>
+      <figure class="lm-shot"><img src="assets/svc_mission.jpg" alt="The Trellis platform running a live application" loading="lazy"><figcaption class="lm-shotcap">Available as a fixed-fee pilot, an enterprise deployment in your environment, or managed by us.</figcaption></figure>
+    </div>
+  </div>
+
+  <div class="lmb light">
     <div class="wrap">
-      <div class="lm-eyebrow">Why Trellis</div>
-      <h2 class="lm-h2 light">Beyond answers. Intelligence you can rely on.</h2>
-      <div class="lm-why">
-        <div><h3>Built around your questions</h3><p>Start with what you need to know, not just the data you already have.</p></div>
-        <div><h3>Know what is missing</h3><p>Understand whether your information is sufficient to support a decision — before you rely on it.</p></div>
-        <div><h3>Evidence you can verify</h3><p>Trace findings to their supporting sources and understand their limitations.</p></div>
-        <div><h3>Designed to grow with you</h3><p>Extend intelligence to new questions, data sources and business domains.</p></div>
+      <div class="lm-eyebrow dark">Why Trellis Intelligence</div>
+      <h2 class="lm-h2">Beyond answers. Intelligence you can rely on.</h2>
+      <div class="lm-why onlight">
+        <div><h3>Built around your questions</h3><p>Every engagement starts with what you need to know, not just the data you already have.</p></div>
+        <div><h3>Know what is missing</h3><p>We tell you whether your information is sufficient to support a decision — before you rely on it.</p></div>
+        <div><h3>Evidence you can verify</h3><p>Findings trace to their sources, with their limitations stated.</p></div>
+        <div><h3>Practitioners, not generalists</h3><p>Experience developing, evaluating and assuring AI where being wrong is expensive.</p></div>
       </div>
-      <a class="lm-link light" href="#solution">See how it works →</a>
     </div>
   </div>
 
-  <div class="lmb light principle">
+  <div class="lmb dark principle-dark">
     <div class="wrap lm-principle">
-      <h2 class="lm-h2">An answer you cannot trace is an answer you cannot trust.</h2>
+      <h2 class="lm-h2 light">An answer you cannot trace is an answer you cannot trust.</h2>
       <p>Built on evidence. Designed for transparency. Focused on human decisions.</p>
-      <a class="lm-link" href="#about">Our mission →</a>
+      <a class="lm-link light" href="#about">Our mission →</a>
     </div>
   </div>
 
-  <div class="lmb dark cta">
+  <div class="lmb cta">
     <div class="wrap lm-cta2">
-      <h2 class="lm-h2 light">What could your data tell you?</h2>
-      <p>Bring us a business challenge, a complex question or an unexplored opportunity. Discover what connected intelligence can do for your organization.</p>
-      <div class="lm-ctas"><a class="lm-btn" href="#request">Request a demo</a><a class="lm-btn ghost" href="#services">Explore our services</a></div>
+      <h2 class="lm-h2">What could your data tell you?</h2>
+      <p>Bring us a business challenge, a complex question or an AI system you need to trust. We will tell you what is possible — and show you, on your data.</p>
+      <div class="lm-ctas"><a class="lm-btn solid" href="#request">Talk to us</a><a class="lm-btn ghostdark" href="#services">Explore our services</a></div>
     </div>
   </div>
 
@@ -839,7 +878,7 @@
 
   <div class="lmb dark lm-hero sol">
     <div class="wrap">
-      <div class="lm-eyebrow">Our solution</div>
+      <div class="lm-eyebrow">Our product · the Trellis platform</div>
       <h1>One intelligent platform.<br><em>Built around your questions.</em></h1>
       <p>Trellis connects your data, builds domain-specific knowledge, and orchestrates AI and analytics to deliver actionable intelligence with traceable evidence.</p>
       <p class="sol-second">Designed to adapt to different industries, business objectives and data environments — without rebuilding the underlying platform.</p>
@@ -954,19 +993,39 @@
   <div class="svcb dark open">
     <div class="wrap svc-open">
       <div class="svc-open-text">
-        <h2 class="svc-display">Deploy Trellis around <em>one</em> high-value mission.</h2>
-        <p class="svc-lead">Every engagement begins as a single mission on your own data, scoped to a question you already care about. You see a working answer with its evidence before committing to anything larger.</p>
-        <div class="svc-ctas"><a class="svc-btn" href="#request">Book a scoping call</a><a class="svc-textlink" href="https://app.trellis-intelligence.com" target="_blank" rel="noopener">See a live mission →</a></div>
+        <h2 class="svc-display">AI services, delivered <em>with evidence.</em></h2>
+        <p class="svc-lead">Strategy, engineering, custom AI and independent assurance — scoped to a question you already care about, built on your data, and handed over so your team owns it. Where it fits, we deliver on Trellis, our own platform; where it does not, we build what fits.</p>
+        <div class="svc-ctas"><a class="svc-btn" href="#request">Book a scoping call</a><a class="svc-textlink" href="#solution">About the platform →</a></div>
       </div>
       <figure class="svc-shot float">
         <div class="frame"><span></span><span></span><span></span><em>app.trellis-intelligence.com</em></div>
-        <img src="assets/svc_mission.jpg" alt="The Trellis console: the US bicycle supply-chain mission, its data plan and the datalake at a glance" loading="lazy">
+        <img src="assets/svc_mission.jpg" alt="A Trellis application in use" loading="lazy">
       </figure>
     </div>
   </div>
 
+  <!-- ░ service lines ░ -->
+  <div class="svcb cream after-float lines">
+    <div class="wrap">
+      <div class="svc-path-head"><span class="legend">Service lines</span><span class="svc-path-note">engage any one on its own, or as a path from first question to production</span></div>
+      <div class="svc-lines">
+        <div><span class="n">01</span><h3>AI strategy &amp; readiness</h3><p>Where AI can change a decision in your organization, which questions to start with, and whether the data you hold can support them. Ends in a prioritized plan and a scoped first build.</p></div>
+        <div><span class="n">02</span><h3>Data &amp; knowledge engineering</h3><p>Connect the systems, documents and feeds you already have into one knowledge environment — resolved entities, relationships, lineage — ready for analytics and AI.</p></div>
+        <div><span class="n">03</span><h3>Custom AI solutions &amp; agents</h3><p>Applications, agents and analytical models for your questions and workflows, integrated with the systems you run and handed over with the documentation to keep them.</p></div>
+        <div><span class="n">04</span><h3>Decision-intelligence applications on Trellis</h3><p>When the problem is fragmented information and consequential decisions, we deliver on our platform: a fixed-fee pilot in weeks, then production in your environment or managed by us.</p></div>
+        <div><span class="n">05</span><h3>AI assurance, evaluation &amp; security</h3><p>Independent evaluation, explainability and risk frameworks, governance and readiness review, red teaming and secure-design review — for any AI system, ours or anyone else's.</p></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="svcb white">
+    <div class="wrap">
+      <div class="svc-path-head"><span class="legend">Delivering on Trellis</span><span class="svc-path-note">how a decision-intelligence engagement runs on our platform</span></div>
+    </div>
+  </div>
+
   <!-- ░ 01 ░ -->
-  <div class="svcb cream after-float">
+  <div class="svcb white">
     <div class="wrap svc-offer">
       <div class="svc-offer-text">
         <span class="svc-wm">01</span>
@@ -1067,8 +1126,8 @@
   <div class="svcb dark close">
     <div class="wrap svc-close">
       <div>
-        <h3 class="svc-display sm">Start with a scoping call.</h3>
-        <p class="svc-lead">One question worth answering, the data it needs, and a fixed-fee pilot measured in weeks. Aerospace, trade and supply chain, patents and weather-model evaluation already run this way — see <a href="#usecases">Use cases</a>.</p>
+        <h3 class="svc-display sm">Start with one question.</h3>
+        <p class="svc-lead">Tell us the decision that is hard today. We will say which service fits, what it would take, and show you a first result on your own data.</p>
       </div>
       <div class="svc-close-cta"><a class="svc-btn" href="#request">Book a scoping call</a><span class="svc-fine">Every answer with its evidence · access scoped to the work · your data inside your boundary</span></div>
     </div>
@@ -1135,12 +1194,12 @@
   <div class="wrap lm-footer-grid">
     <div class="lm-footer-brand">
       <a class="brand" href="#home"><span class="dot"></span>Trellis<small>Intelligence LLC</small></a>
-      <p>Connected intelligence. Confident decisions.</p>
+      <p>AI services and the Trellis decision-intelligence platform.</p>
       <p><a href="#request" class="fmail" id="fMail" title="Click to copy">aimanian@trellis-intelligence.com</a></p>
     </div>
-    <div><h4>Platform</h4><a href="#solution">Solution</a><a href="#usecases">Use cases</a><a href="https://app.trellis-intelligence.com" target="_blank" rel="noopener">Live application</a></div>
-    <div><h4>How we deliver</h4><a href="#services">Mission pilot</a><a href="#services">Enterprise deployment</a><a href="#services">Specialized advisory</a><a href="#usecases">Use cases</a></div>
-    <div><h4>Company</h4><a href="#about">Mission</a><a href="#request">Request a demo</a><a href="https://www.linkedin.com/in/anahita-imanian-a8072063/" target="_blank" rel="noopener">LinkedIn</a></div>
+    <div><h4>Services</h4><a href="#services">AI strategy &amp; readiness</a><a href="#services">Data &amp; knowledge engineering</a><a href="#services">Custom AI &amp; agents</a><a href="#services">Assurance &amp; red teaming</a></div>
+    <div><h4>Trellis platform</h4><a href="#solution">The platform</a><a href="#usecases">Use cases</a><a href="https://app.trellis-intelligence.com" target="_blank" rel="noopener">Live application</a></div>
+    <div><h4>Company</h4><a href="#about">Mission</a><a href="#request">Talk to us</a><a href="https://www.linkedin.com/in/anahita-imanian-a8072063/" target="_blank" rel="noopener">LinkedIn</a></div>
   </div>
   <div class="wrap lm-footer-legal"><p>© 2026 Trellis Intelligence LLC · All rights reserved.</p></div>
 </footer>
