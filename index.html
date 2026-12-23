@@ -754,8 +754,18 @@
   .svc-lines .n { font-family: 'Roboto Mono', monospace; font-size: 12px; font-weight: 700; color: var(--accent-2); }
   .svc-lines h3 { margin: 10px 0 8px; font-size: 22px; letter-spacing: -0.01em; line-height: 1.2; }
   .svc-lines p { margin: 0; font-size: 14.5px; line-height: 1.6; color: var(--text-mute); }
-  .svc-lines > div:nth-child(4) h3 { color: var(--accent); }
   @media (max-width: 900px) { .lm-product { grid-template-columns: 1fr; gap: 28px; } .svc-lines { grid-template-columns: 1fr; } }
+
+  .lm-doors { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 28px; max-width: 620px; }
+  .lm-door { display: block; text-decoration: none; color: #F1F5F9; border: 1px solid rgba(241,245,249,0.22); border-radius: 8px; padding: 16px 18px; background: rgba(255,255,255,0.04); transition: border-color .15s, background .15s; }
+  .lm-door:hover { border-color: var(--sky); background: rgba(56,189,248,0.08); }
+  .lm-door.product { border-color: rgba(245,196,81,0.55); } .lm-door.product:hover { border-color: var(--gold); background: rgba(245,196,81,0.08); }
+  .lm-door .k { display: block; font-size: 10.5px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--sky); font-weight: 700; margin-bottom: 6px; }
+  .lm-door.product .k { color: var(--gold); }
+  .lm-door strong { display: block; font-size: 17px; margin-bottom: 4px; }
+  .lm-door small { display: block; font-size: 12.5px; color: var(--slate); line-height: 1.4; margin-bottom: 10px; }
+  .lm-door .go { font-size: 13px; font-weight: 700; color: #F8FAFC; }
+  @media (max-width: 560px) { .lm-doors { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
@@ -765,8 +775,8 @@
     <a class="brand" href="#home" data-view="home"><span class="dot"></span>Trellis<small>Intelligence LLC</small></a>
     <div class="navlinks">
       <a data-view="home" href="#home">Home</a>
-      <a data-view="services" href="#services">Services</a>
-      <a data-view="solution" href="#solution">Trellis platform</a>
+      <a data-view="services" href="#services">AI services</a>
+      <a data-view="solution" href="#solution">Trellis · product</a>
       <a data-view="usecases" href="#usecases">Use cases</a>
       <a data-view="about" href="#about">Mission</a>
       <a class="cta" href="#request">Talk to us</a>
@@ -780,11 +790,13 @@
   <div class="lmb dark lm-hero">
     <div class="wrap lm-hero-grid">
       <div>
-        <div class="lm-eyebrow">AI services · decision-intelligence platform</div>
+        <div class="lm-eyebrow">Trellis Intelligence</div>
         <h1>AI your organization<br>can <em>act on.</em></h1>
-        <p>Trellis Intelligence designs, builds and assures AI and data solutions for decisions that have to hold up — and delivers them on Trellis, our own platform for turning fragmented information into connected knowledge, actionable insights and trustworthy decisions.</p>
-        <div class="lm-ctas"><a class="lm-btn" href="#services">Our services</a><a class="lm-btn ghost" href="#solution">Meet the Trellis platform</a></div>
-        <p class="lm-tagline">Services with a product behind them. A product with practitioners behind it.</p>
+        <p>We provide AI services — strategy, data and knowledge engineering, custom AI and independent assurance. And we build Trellis, a decision-intelligence platform that turns fragmented information into connected knowledge, actionable insights and trustworthy decisions.</p>
+        <div class="lm-doors">
+          <a class="lm-door" href="#services"><span class="k">Services</span><strong>What we do for you</strong><small>Strategy · engineering · custom AI · assurance</small><span class="go">Our services →</span></a>
+          <a class="lm-door product" href="#solution"><span class="k">Product</span><strong>What we built</strong><small>Trellis — the decision-intelligence platform</small><span class="go">Meet Trellis →</span></a>
+        </div>
       </div>
       <div class="lm-vizwrap"><svg class="lm-viz" viewBox="0 0 560 360" role="img" aria-label="Sources connected through Trellis into insights, decisions and evidence">
           <defs><linearGradient id="g1" x1="0" x2="1"><stop offset="0" stop-color="#38BDF8" stop-opacity=".15"/><stop offset="1" stop-color="#38BDF8" stop-opacity=".9"/></linearGradient></defs>
@@ -811,7 +823,7 @@
 
   <div class="lmb light">
     <div class="wrap">
-      <div class="lm-eyebrow dark">What we do</div>
+      <div class="lm-eyebrow dark">Services — what we do for you</div>
       <h2 class="lm-h2">AI services, end to end.</h2>
       <p class="lm-sub">From the first question to a system in daily use — strategy, engineering, applications and assurance, delivered by people who have done it in safety-critical and regulated settings.</p>
       <div class="lm-caps svc4">
@@ -826,9 +838,9 @@
   <div class="lmb dark product">
     <div class="wrap lm-product">
       <div>
-        <div class="lm-eyebrow">Our product</div>
-        <h2 class="lm-h2 light">Trellis. The platform behind the services.</h2>
-        <p>An adaptive decision-intelligence platform that connects your data, builds domain-specific knowledge, and orchestrates AI and analytics to deliver actionable intelligence with traceable evidence. Configured to your questions — not rebuilt for each one.</p>
+        <div class="lm-eyebrow">Product — what we built</div>
+        <h2 class="lm-h2 light">Trellis. Our decision-intelligence platform.</h2>
+        <p>A product in its own right: an adaptive platform that connects your data, builds domain-specific knowledge, and orchestrates AI and analytics to deliver actionable intelligence with traceable evidence. Configured to your questions — not rebuilt for each one. Used in our own engagements, and available on its own.</p>
         <div class="lm-three dark">
           <div><span class="n">Connect</span><p>Unify fragmented data, documents and systems.</p></div>
           <div><span class="n">Reason</span><p>Investigate complex questions with AI and analytics.</p></div>
@@ -836,7 +848,7 @@
         </div>
         <div class="lm-ctas"><a class="lm-btn" href="#solution">Explore the platform</a><a class="lm-link light" href="#usecases">See it applied →</a></div>
       </div>
-      <figure class="lm-shot"><img src="assets/svc_mission.jpg" alt="The Trellis platform running a live application" loading="lazy"><figcaption class="lm-shotcap">Available as a fixed-fee pilot, an enterprise deployment in your environment, or managed by us.</figcaption></figure>
+      <figure class="lm-shot"><img src="assets/svc_mission.jpg" alt="The Trellis platform running a live application" loading="lazy"><figcaption class="lm-shotcap">Available as a fixed-fee pilot, then in your environment or managed by us.</figcaption></figure>
     </div>
   </div>
 
@@ -932,6 +944,34 @@
     </div>
   </div>
 
+  <div class="lmb cream">
+    <div class="wrap">
+      <div class="lm-eyebrow dark">How you get Trellis</div>
+      <h2 class="lm-h2">A pilot first. Then production, your way.</h2>
+      <p class="lm-sub">A fixed-scope, fixed-fee pilot on representative data in weeks — a working system answering your questions, not a slide deck about one. Then into daily use, on your infrastructure or managed by us.</p>
+      <div class="svc-run">
+        <div class="svc-run-head"><span class="legend">Three ways to run it</span><span class="svc-path-note">the same software, delivered whichever way suits your security posture and your procurement</span></div>
+        <div class="svc-run-grid">
+          <div class="svc-mode">
+            <div class="pict"><div class="boundary you"><span class="bl">your boundary</span><div class="node">Trellis</div><div class="node data">your data</div></div></div>
+            <h3>In your environment</h3>
+            <p>Deployed on your infrastructure or your cloud tenancy. <b>Your data never leaves your boundary</b> — open-source-first and cloud-portable, so nothing is tied to infrastructure of ours.</p>
+          </div>
+          <div class="svc-mode">
+            <div class="pict"><div class="boundary us"><span class="bl">run by us</span><div class="node">Trellis</div></div><div class="link"></div><div class="boundary you small"><span class="bl">you</span><div class="node data">answers</div></div></div>
+            <h3>Managed for you</h3>
+            <p>We host and run the mission as a subscription, so your team gets the answers without standing up anything. Suited to smaller teams and early pilots.</p>
+          </div>
+          <div class="svc-mode">
+            <div class="pict"><div class="boundary pilot"><span class="bl">pilot · representative data</span><div class="node">Trellis</div><div class="node data">sample</div></div></div>
+            <h3>Inside a pilot</h3>
+            <p>We run it end to end on representative data while you decide. If you continue, it moves to whichever option suits you: self-hosted or managed.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <div class="lmb light principle">
     <div class="wrap lm-principle">
       <h2 class="lm-h2">Your questions. Your data. Your intelligence.</h2>
@@ -994,8 +1034,8 @@
     <div class="wrap svc-open">
       <div class="svc-open-text">
         <h2 class="svc-display">AI services, delivered <em>with evidence.</em></h2>
-        <p class="svc-lead">Strategy, engineering, custom AI and independent assurance — scoped to a question you already care about, built on your data, and handed over so your team owns it. Where it fits, we deliver on Trellis, our own platform; where it does not, we build what fits.</p>
-        <div class="svc-ctas"><a class="svc-btn" href="#request">Book a scoping call</a><a class="svc-textlink" href="#solution">About the platform →</a></div>
+        <p class="svc-lead">Strategy, engineering, custom AI and independent assurance — scoped to a question you already care about, built on your data, and handed over so your team owns it.</p>
+        <div class="svc-ctas"><a class="svc-btn" href="#request">Book a scoping call</a><a class="svc-textlink" href="#usecases">What we have built →</a></div>
       </div>
       <figure class="svc-shot float">
         <div class="frame"><span></span><span></span><span></span><em>app.trellis-intelligence.com</em></div>
@@ -1012,78 +1052,8 @@
         <div><span class="n">01</span><h3>AI strategy &amp; readiness</h3><p>Where AI can change a decision in your organization, which questions to start with, and whether the data you hold can support them. Ends in a prioritized plan and a scoped first build.</p></div>
         <div><span class="n">02</span><h3>Data &amp; knowledge engineering</h3><p>Connect the systems, documents and feeds you already have into one knowledge environment — resolved entities, relationships, lineage — ready for analytics and AI.</p></div>
         <div><span class="n">03</span><h3>Custom AI solutions &amp; agents</h3><p>Applications, agents and analytical models for your questions and workflows, integrated with the systems you run and handed over with the documentation to keep them.</p></div>
-        <div><span class="n">04</span><h3>Decision-intelligence applications on Trellis</h3><p>When the problem is fragmented information and consequential decisions, we deliver on our platform: a fixed-fee pilot in weeks, then production in your environment or managed by us.</p></div>
-        <div><span class="n">05</span><h3>AI assurance, evaluation &amp; security</h3><p>Independent evaluation, explainability and risk frameworks, governance and readiness review, red teaming and secure-design review — for any AI system, ours or anyone else's.</p></div>
+        <div><span class="n">04</span><h3>AI assurance, evaluation &amp; security</h3><p>Independent evaluation, explainability and risk frameworks, governance and readiness review, red teaming and secure-design review — for any AI system, ours or anyone else's.</p></div>
       </div>
-    </div>
-  </div>
-
-  <div class="svcb white">
-    <div class="wrap">
-      <div class="svc-path-head"><span class="legend">Delivering on Trellis</span><span class="svc-path-note">how a decision-intelligence engagement runs on our platform</span></div>
-    </div>
-  </div>
-
-  <!-- ░ 01 ░ -->
-  <div class="svcb white">
-    <div class="wrap svc-offer">
-      <div class="svc-offer-text">
-        <span class="svc-wm">01</span>
-        <h3 class="svc-display sm">Mission pilot</h3>
-        <p class="svc-promise">One mission, working, in weeks. Fixed scope, fixed fee.</p>
-        <ul class="svc-list">
-          <li>A single mission on representative data, built with your team watching.</li>
-          <li>Real questions answered with citations — not a slide deck about one.</li>
-          <li>The sources that mission needs, connected and checked.</li>
-          <li>Nothing to install or procure while you are still deciding.</li>
-        </ul>
-        <p class="svc-keep"><b>You keep</b> the mission configuration, the connected sources and every answer produced.</p>
-      </div>
-      <figure class="svc-shot">
-        <img src="assets/svc_readiness.jpg" alt="Question readiness: each question group graded on the data that has actually arrived" loading="lazy">
-        <figcaption><b>Week 3 of a pilot.</b> Each question group graded on the data that actually arrived, with what it still needs.</figcaption>
-      </figure>
-    </div>
-  </div>
-
-  <!-- ░ 02 ░ -->
-  <div class="svcb white two">
-    <div class="wrap svc-offer flip">
-      <div class="svc-offer-text">
-        <span class="svc-wm">02</span>
-        <h3 class="svc-display sm">Enterprise deployment</h3>
-        <p class="svc-promise">A proven mission into daily use, in your environment.</p>
-        <ul class="svc-list">
-          <li>Integration with the systems you already run.</li>
-          <li>Configuration for additional missions; custom agents built against your data.</li>
-          <li>The operational handover, so your own team owns it.</li>
-          <li>Your infrastructure or cloud tenancy — or managed by us as a subscription.</li>
-        </ul>
-        <p class="svc-keep"><b>Scoped per deployment.</b> No platform licence to renew; nothing stops working if an engagement ends.</p>
-      </div>
-      <figure class="svc-shot">
-        <img src="assets/svc_lineage.jpg" alt="An alert opened to the objects it was built from, two levels up, each with the edge it came through" loading="lazy">
-        <figcaption><b>Any object, opened to what it was computed from.</b> The lineage a reviewer, or a regulator, can follow.</figcaption>
-      </figure>
-    </div>
-  </div>
-
-  <!-- ░ 03 ░ -->
-  <div class="svcb dark">
-    <div class="wrap svc-offer">
-      <div class="svc-offer-text">
-        <span class="svc-wm">03</span>
-        <h3 class="svc-display sm">Specialized advisory</h3>
-        <p class="svc-promise">Assurance, evaluation and security for AI systems — yours or anyone's.</p>
-        <p class="svc-keep">Independent of the platform. Led by practitioners who have developed, evaluated and assured AI for safety-critical and regulated environments, where an answer has to survive review.</p>
-      </div>
-      <ul class="svc-services">
-        <li><span>AI assurance &amp; evaluation</span></li>
-        <li><span>Explainability &amp; risk frameworks</span></li>
-        <li><span>Governance &amp; readiness review</span></li>
-        <li><span>Red teaming</span><small>prompt injection · data leakage · agent misuse</small></li>
-        <li><span>Secure-design review</span></li>
-      </ul>
     </div>
   </div>
 
@@ -1091,33 +1061,13 @@
   <div class="svcb cream">
     <div class="wrap">
       <div class="svc-path">
-        <div class="svc-path-head"><span class="legend">How an engagement runs</span><span class="svc-path-note">weeks, not quarters — and you keep what was built at every stop</span></div>
+        <div class="svc-path-head"><span class="legend">How an engagement runs</span><span class="svc-path-note">weeks, not quarters — and you keep what was built at every stop, whichever service you engage</span></div>
         <ol class="svc-stops">
           <li><span class="dot"></span><span class="when">Day 1</span><strong>Scoping call</strong><p>Pick the one question worth answering, and the sources it needs.</p></li>
-          <li class="major"><span class="dot"></span><span class="when">Weeks</span><strong>Mission pilot</strong><p>Fixed scope, fixed fee. One mission on representative data, built with your team watching.</p></li>
+          <li class="major"><span class="dot"></span><span class="when">Weeks</span><strong>First build</strong><p>Fixed scope, fixed fee. A first result on your own data, built with your team watching.</p></li>
           <li><span class="dot"></span><span class="when">Decision</span><strong>Continue · extend · stop</strong><p>Into production, a second mission, or stop. You keep what was built either way.</p></li>
-          <li class="major"><span class="dot"></span><span class="when">Months</span><strong>Enterprise deployment</strong><p>Into daily use in your environment, with the handover so your team owns it.</p></li>
+          <li class="major"><span class="dot"></span><span class="when">Months</span><strong>Into daily use</strong><p>Integrated with what you run, with the handover so your team owns it.</p></li>
         </ol>
-      </div>
-      <div class="svc-run">
-        <div class="svc-run-head"><span class="legend">How you run it</span><span class="svc-path-note">the same software, delivered whichever way suits your security posture and your procurement</span></div>
-        <div class="svc-run-grid">
-          <div class="svc-mode">
-            <div class="pict"><div class="boundary you"><span class="bl">your boundary</span><div class="node">Trellis</div><div class="node data">your data</div></div></div>
-            <h3>In your environment</h3>
-            <p>Deployed on your infrastructure or your cloud tenancy. <b>Your data never leaves your boundary</b> — open-source-first and cloud-portable, so nothing is tied to infrastructure of ours.</p>
-          </div>
-          <div class="svc-mode">
-            <div class="pict"><div class="boundary us"><span class="bl">run by us</span><div class="node">Trellis</div></div><div class="link"></div><div class="boundary you small"><span class="bl">you</span><div class="node data">answers</div></div></div>
-            <h3>Managed for you</h3>
-            <p>We host and run the mission as a subscription, so your team gets the answers without standing up anything. Suited to smaller teams and early pilots.</p>
-          </div>
-          <div class="svc-mode">
-            <div class="pict"><div class="boundary pilot"><span class="bl">pilot · representative data</span><div class="node">Trellis</div><div class="node data">sample</div></div></div>
-            <h3>Inside a pilot</h3>
-            <p>We run it end to end on representative data while you decide. If you continue, it moves to whichever option suits you: self-hosted or managed.</p>
-          </div>
-        </div>
       </div>
     </div>
   </div>
